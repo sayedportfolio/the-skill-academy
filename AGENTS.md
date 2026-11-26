@@ -47,6 +47,34 @@ When requirements conflict, ask Sayed to resolve the conflict. A draft, code con
 - Use the WordPress REST API only where an approved feature requires it.
 - Maintain one WordPress installation and one unified CMS.
 
+### 3.1 WordPress Installation Directory
+
+**Approved decision (confirmed by Sayed):** WordPress is installed in a subdirectory named `wordpress/` inside the repository root, not at the repository root itself.
+
+```
+the-skill-academy/          ← repository root
+├── wordpress/              ← WordPress installation lives here
+│   ├── wp-admin/
+│   ├── wp-includes/
+│   ├── wp-content/
+│   │   ├── themes/
+│   │   │   └── tsa-theme/
+│   │   └── plugins/
+│   │       └── tsa-core/
+│   ├── wp-config.php       ← excluded from Git via .gitignore
+│   ├── wp-config-sample.php
+│   └── index.php
+├── AGENTS.md
+├── README.md
+├── .gitignore
+└── docs/
+```
+
+- All WordPress core files, the custom theme (`tsa-theme`), and the custom plugin (`tsa-core`) live under `wordpress/`.
+- The repository root contains only project documentation, configuration, and instructions.
+- Do not move WordPress core files to the repository root.
+- The `.gitignore` rules for WordPress paths apply under `wordpress/` accordingly.
+
 Do not introduce Next.js, another frontend framework/application, a headless CMS, a second CMS, a separate application backend, or a separate content database. Do not use an off-the-shelf theme or make a page builder a required architectural dependency.
 
 Prefer WordPress APIs and native storage. Do not create custom database tables for ordinary content. Never assume the database prefix is `wp_`. Do not modify WordPress core files.

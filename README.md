@@ -73,11 +73,10 @@ Do not add these features unless the project owner approves a scope change.
 The intended repository layout uses a root-level WordPress installation. The following is the target structure; it may evolve as implementation details are finalized.
 
 ```text
-the-skill-academy/
+the-skill-academy/              ← repository root
 ├── AGENTS.md
 ├── README.md
 ├── .gitignore
-├── .env.example
 ├── docs/
 │   ├── 01-BRD-The-Skill-Academy.md
 │   ├── 02-PRD-The-Skill-Academy-v1.3.md
@@ -94,16 +93,18 @@ the-skill-academy/
 │   └── 13-DEPLOYMENT-LAUNCH-CHECKLIST-The-Skill-Academy-v1.0.md
 ├── .github/
 │   └── workflows/
-├── wp-admin/
-├── wp-content/
-│   ├── plugins/
-│   │   └── tsa-core/
-│   ├── themes/
-│   │   └── tsa-theme/
-│   └── uploads/                 # Runtime media; normally excluded from Git
-├── wp-includes/
-├── wp-config-sample.php
-└── [other WordPress root files]
+└── wordpress/                  ← WordPress installation lives here
+    ├── wp-admin/
+    ├── wp-includes/
+    ├── wp-content/
+    │   ├── plugins/
+    │   │   └── tsa-core/
+    │   ├── themes/
+    │   │   └── tsa-theme/
+    │   └── uploads/            # Runtime media; excluded from Git
+    ├── wp-config-sample.php
+    ├── wp-config.php           # Excluded from Git; never commit credentials
+    └── [other WordPress core files]
 ```
 
 ### Main project components
@@ -112,10 +113,11 @@ the-skill-academy/
 |---|---|
 | `AGENTS.md` | Persistent instructions and constraints for Codex and other coding agents. |
 | `docs/` | Approved project requirements, specifications, testing and handover documents. |
-| `wp-content/themes/tsa-theme/` | Public-facing presentation, templates, styling and frontend interactions. |
-| `wp-content/plugins/tsa-core/` | Project-specific functionality such as custom content types, taxonomies, metadata, forms and required integrations. |
+| `wordpress/` | WordPress installation subdirectory. All WordPress core files live here. |
+| `wordpress/wp-content/themes/tsa-theme/` | Public-facing presentation, templates, styling and frontend interactions. |
+| `wordpress/wp-content/plugins/tsa-core/` | Project-specific functionality such as custom content types, taxonomies, metadata, forms and required integrations. |
 | `.github/workflows/` | CI/CD workflow definitions, once the implementation and deployment approach are finalized. |
-| `wp-content/uploads/` | Runtime-uploaded media; do not commit user-uploaded or environment-specific media by default. |
+| `wordpress/wp-content/uploads/` | Runtime-uploaded media; do not commit user-uploaded or environment-specific media by default. |
 
 Keep presentation concerns in the theme and essential project data/functionality in the custom plugin. Switching or updating the theme must not remove the site's courses, jobs, articles, announcements, or other essential content.
 

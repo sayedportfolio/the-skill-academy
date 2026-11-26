@@ -5,63 +5,55 @@
 
 
 # -----------------------------------------------------------------------------
+# WordPress is installed under the wordpress/ subdirectory.
+# All WordPress-specific exclusions are scoped to that path.
+# -----------------------------------------------------------------------------
+
 # WordPress configuration — NEVER commit real credentials
-# -----------------------------------------------------------------------------
-wp-config.php
+wordpress/wp-config.php
 
 
-# -----------------------------------------------------------------------------
 # WordPress core files
-# Keep wp-content/ tracked but exclude runtime-generated subdirectories below.
-# WordPress core itself is managed by the hosting environment or deployment
-# process, not committed to this repository.
-# -----------------------------------------------------------------------------
-/wp-admin/
-/wp-includes/
-/wp-*.php
-!/wp-config-sample.php
-/index.php
-/xmlrpc.php
-/license.txt
-/readme.html
+# Core is managed by the hosting environment or deployment process,
+# not committed to this repository.
+wordpress/wp-admin/
+wordpress/wp-includes/
+wordpress/wp-*.php
+!wordpress/wp-config-sample.php
+wordpress/index.php
+wordpress/xmlrpc.php
+wordpress/license.txt
+wordpress/readme.html
 
 
-# -----------------------------------------------------------------------------
 # Uploads — runtime media, not source code
-# -----------------------------------------------------------------------------
-wp-content/uploads/
-wp-content/upgrade/
-wp-content/backup-db/
-wp-content/backups/
+wordpress/wp-content/uploads/
+wordpress/wp-content/upgrade/
+wordpress/wp-content/backup-db/
+wordpress/wp-content/backups/
 
 
-# -----------------------------------------------------------------------------
 # Cache and generated files
-# -----------------------------------------------------------------------------
-wp-content/cache/
-wp-content/advanced-cache.php
-wp-content/object-cache.php
-wp-content/db.php
-wp-content/wp-cache-config.php
+wordpress/wp-content/cache/
+wordpress/wp-content/advanced-cache.php
+wordpress/wp-content/object-cache.php
+wordpress/wp-content/db.php
+wordpress/wp-content/wp-cache-config.php
 
 
-# -----------------------------------------------------------------------------
 # Third-party plugins and themes
 # Only the project-owned tsa-theme and tsa-core are tracked.
 # All other plugins and themes are managed separately.
-# -----------------------------------------------------------------------------
-wp-content/plugins/*
-!wp-content/plugins/tsa-core/
+wordpress/wp-content/plugins/*
+!wordpress/wp-content/plugins/tsa-core/
 
-wp-content/themes/*
-!wp-content/themes/tsa-theme/
+wordpress/wp-content/themes/*
+!wordpress/wp-content/themes/tsa-theme/
 
 
-# -----------------------------------------------------------------------------
 # Logs
-# -----------------------------------------------------------------------------
 *.log
-wp-content/debug.log
+wordpress/wp-content/debug.log
 
 
 # -----------------------------------------------------------------------------
@@ -109,9 +101,7 @@ vendor/
 composer.lock
 
 
-# -----------------------------------------------------------------------------
 # Local XAMPP / environment-specific
-# -----------------------------------------------------------------------------
 *.sql
 *.sql.gz
-wp-content/uploads/**
+wordpress/wp-content/uploads/**
