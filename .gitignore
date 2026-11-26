@@ -105,3 +105,6 @@ composer.lock
 *.sql
 *.sql.gz
 wordpress/wp-content/uploads/**
+
+# WP-CLI — local development tool, not part of the project source
+wp-cli.phar
