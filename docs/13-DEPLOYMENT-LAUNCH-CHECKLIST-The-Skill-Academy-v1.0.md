@@ -3,7 +3,7 @@
 **Project:** The Skill Academy Website  
 **Document ID:** 13  
 **Version:** 1.0  
-**Status:** Draft for Review  
+**Status:** Approved by Sayed
 **Prepared by:** Metubs  
 **Prepared on:** 26 November 2026  
 **Approval authority:** Sayed
@@ -600,13 +600,13 @@ Passing automated checks alone does not constitute business acceptance or permis
 
 ## 18. Approval
 
-This document is **Draft for Review**. It becomes approved only after Sayed explicitly approves it.
+This document was approved by Sayed on 26 November 2026. Approval of this checklist does not select hosting or authorize production deployment.
 
 Approval confirms the deployment and launch checklist, GitHub/CI/CD requirements, release controls, and operational process baseline. It does not automatically approve a hosting provider, server configuration, domain, deployment architecture, CI/CD implementation details, backup policy, or production launch.
 
 | Reviewer | Role | Status | Date |
 |---|---|---|---|
-| Sayed | Project and delivery lead | Pending review | — |
+| Sayed | Project and delivery lead | Approved | 26 November 2026 |
 
 ### Change history
 

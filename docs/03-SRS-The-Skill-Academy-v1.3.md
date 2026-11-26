@@ -6,11 +6,11 @@
 | Document ID | TSA-SRS-003 |
 | Version | 1.3 |
 | Prepared on | 24 November 2026 |
-| Status | Draft for review |
+| Status | Approved by Sayed |
 | Related documents | 01-BRD-The-Skill-Academy.md; 02-PRD-The-Skill-Academy.md |
 | Product | The Skill Academy Website |
 
-> **Document status:** This SRS translates the PRD into detailed, testable software requirements. Version 1.0 was approved by Sayed; amendments in versions 1.1 and 1.2 are pending his review. Technology choices and unresolved business decisions remain explicitly open.
+> **Document status:** This SRS translates the PRD into detailed, testable software requirements. Version 1.3 was approved by Sayed on 26 November 2026. Technology choices and unresolved business decisions remain explicitly open.
 
 ---
 
@@ -904,11 +904,11 @@ These decisions are required before the relevant implementation details can be f
 
 ## 13. Approval
 
-This SRS is a draft for review. Approval confirms that the described system behaviour is an acceptable basis for design and technical planning. Open decisions may remain pending only where they do not block the next activity; they must be resolved before the affected feature is implemented or released.
+This SRS v1.3 was approved by Sayed on 26 November 2026. Approval confirms that the described system behaviour is an acceptable basis for design and technical planning. Open decisions may remain pending only where they do not block the next activity; they must be resolved before the affected feature is implemented or released.
 
 | Reviewer | Role | Status | Date |
 |---|---|---|---|
-| Sayed / Metubs | Project and delivery lead | Pending review | — |
+| Sayed / Metubs | Project and delivery lead | Approved | 26 November 2026 |
 | The Skill Academy representative | Client/business approver | Pending review | — |
 
 ### Change history

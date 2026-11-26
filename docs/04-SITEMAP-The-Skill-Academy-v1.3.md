@@ -6,11 +6,11 @@
 | Document ID | TSA-SITEMAP-004 |
 | Version | 1.3 |
 | Prepared on | 24 November 2026 |
-| Status | Draft for review |
+| Status | Approved by Sayed |
 | Related documents | 01-BRD; 02-PRD; 03-SRS |
 | Product | The Skill Academy Website |
 
-> **Document status:** This sitemap translates the current PRD and SRS baselines into a proposed Release 1 page hierarchy and navigation structure. Version 1.0 was pending review; amendments in versions 1.1, 1.2, and 1.3 are pending Sayed's review. Page labels, URLs, and section groupings are proposed. Unconfirmed content must not be invented.
+> **Document status:** This sitemap translates the current PRD and SRS baselines into a proposed Release 1 page hierarchy and navigation structure. Sitemap v1.3 was approved by Sayed on 26 November 2026. Page labels, URLs, and section groupings are proposed. Unconfirmed content must not be invented.
 
 ---
 
@@ -478,7 +478,7 @@ This sitemap is a proposed information architecture for review. Approval confirm
 
 | Reviewer | Role | Status | Date |
 |---|---|---|---|
-| Sayed / Metubs | Project and delivery lead | Pending review | — |
+| Sayed / Metubs | Project and delivery lead | Approved | 26 November 2026 |
 | The Skill Academy representative | Client/business approver | Pending validation, if required | — |
 
 ### Change history

@@ -3,7 +3,7 @@
 
 **Document ID:** TSA-CODEX-012  
 **Version:** 1.0  
-**Status:** Draft for Review  
+**Status:** Approved by Sayed
 **Prepared on:** 26 November 2026  
 **Prepared by:** Metubs  
 **Approval authority:** Sayed  
@@ -60,7 +60,7 @@ Codex must treat the following documents as the authoritative source of project 
 | 10 — Database & API Specification | `10-DATABASE-API-SPEC-The-Skill-Academy-v1.0.md`, Database & API Specification v1.0 | Approved |
 | 11 — Testing & Acceptance Specification | `11-TESTING-ACCEPTANCE-SPEC-The-Skill-Academy-v1.0.md`, Testing & Acceptance Specification v1.0 | Approved |
 
-All eleven documents have been approved by Sayed. Document 12 is a development handover instruction and is a draft until separately approved.
+All Documents 01-13 have been approved by Sayed. Their approved contents remain authoritative; open decisions listed in them remain pending until explicitly resolved.
 
 The repository may use the exact filenames above or an agreed normalized naming convention. Do not silently rename, rewrite, or replace approved source documents. If documents are copied into the repository, preserve their contents and version identifiers.
 
@@ -705,11 +705,11 @@ Do not claim that deployment, backup restoration, email delivery, or production 
 
 ## 19. Approval and Change History
 
-This document is a draft until explicitly approved by Sayed.
+This document was approved by Sayed on 26 November 2026.
 
 | Role | Name | Status | Date |
 |---|---|---|---|
-| Project approval authority | Sayed | Pending review | Pending |
+| Project approval authority | Sayed | Approved | 26 November 2026 |
 | Prepared by | Metubs | Prepared | 26 November 2026 |
 
 ### Change history

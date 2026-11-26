@@ -6,7 +6,7 @@
 | Document ID | TSA-TECH-009 |
 | Version | 1.1 |
 | Prepared on | 26 November 2026 |
-| Status | Draft for review — WordPress architecture approved; operational decisions pending |
+| Status | Approved by Sayed |
 | Prepared by | Metubs |
 | Approval authority | Sayed |
 | Depends on | Approved BRD v1.0, PRD v1.3, SRS v1.3, Sitemap v1.3, User Flows v1.0, Content Specification v1.0, UI/UX Specification v1.1, Design System v1.0 |
@@ -786,7 +786,7 @@ Approval does not confirm that external accounts, credentials, hosting, content,
 
 | Reviewer | Role | Status | Date |
 |---|---|---|---|
-| Sayed | Project and delivery lead | WordPress-only platform decision confirmed; document review pending | 26 November 2026 |
+| Sayed | Project and delivery lead | Approved | 26 November 2026 |
 | The Skill Academy representative | Business/client validation, where required | Pending | — |
 
 ### Change history

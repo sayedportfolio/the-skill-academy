@@ -6,7 +6,7 @@
 | Document ID | TSA-UIUX-007 |
 | Version | 1.1 |
 | Prepared on | 26 November 2026 |
-| Status | Draft for review — updated with Sayed's design direction |
+| Status | Approved by Sayed |
 | Prepared by | Metubs |
 | Project reviewer | Sayed |
 | Related documents | 01-BRD v1.0; 02-PRD v1.3; 03-SRS v1.3; 04-SITEMAP v1.3; 05-USER-FLOWS v1.0; 06-CONTENT-SPEC v1.0 |
@@ -772,7 +772,7 @@ Approval of this document confirms the UX structure, interface behaviour, respon
 
 | Reviewer | Role | Status | Date |
 |---|---|---|---|
-| Sayed / Metubs | Project and delivery lead | Pending review of v1.1 | — |
+| Sayed / Metubs | Project and delivery lead | Approved | 26 November 2026 |
 | The Skill Academy representative | Business/client validation, if required | Pending | — |
 
 ### Change history

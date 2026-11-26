@@ -6,7 +6,7 @@
 | Document ID | TSA-CONTENT-006 |
 | Version | 1.0 |
 | Prepared on | 26 November 2026 |
-| Status | Draft for review |
+| Status | Approved by Sayed |
 | Prepared by | Metubs |
 | Project reviewer | Sayed |
 | Related documents | 01-BRD v1.0; 02-PRD v1.3; 03-SRS v1.3; 04-SITEMAP v1.3; 05-USER-FLOWS v1.0 |
@@ -718,7 +718,7 @@ Approval of this document confirms the content structure, content types, field r
 
 | Reviewer | Role | Status | Date |
 |---|---|---|---|
-| Sayed / Metubs | Project and delivery lead | Pending review | — |
+| Sayed / Metubs | Project and delivery lead | Approved | 26 November 2026 |
 | The Skill Academy representative | Business/client validation, if required | Pending | — |
 
 ### Change history

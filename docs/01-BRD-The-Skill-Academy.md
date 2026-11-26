@@ -8,10 +8,10 @@
 | Prepared by | Metubs |
 | Business location | Berhampore, Murshidabad, West Bengal, India |
 | Version | 1.0 |
-| Status | Baseline draft for client validation |
+| Status | Approved by Sayed |
 | Prepared on | 24 November 2026 |
 
-> **Document status:** This BRD establishes the business context and proposed initial website scope based on information currently available. It is ready for review, but it should not be treated as formally client-approved until the open decisions in Section 16 are confirmed.
+> **Document status:** This BRD was approved by Sayed on 26 November 2026. Open decisions in Section 16 remain pending and must be resolved before the affected feature or content is implemented.
 
 ---
 
@@ -320,6 +320,8 @@ Approval confirms that the business objectives and proposed initial scope are un
 |---|---|---|---|
 | Client representative — The Skill Academy |  |  |  |
 | Project representative — Metubs |  |  |  |
+| Project approval authority | Sayed | Approved | 26 November 2026 |
+
 
 ---
 

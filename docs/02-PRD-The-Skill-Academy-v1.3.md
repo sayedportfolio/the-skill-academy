@@ -6,11 +6,11 @@
 | Document ID | TSA-PRD-002 |
 | Version | 1.3 |
 | Prepared on | 24 November 2026 |
-| Status | Draft for review |
+| Status | Approved by Sayed |
 | Related document | 01-BRD-The-Skill-Academy.md |
 | Product | The Skill Academy Website |
 
-> **Document status:** This is a product requirements baseline prepared from the information currently available. Version 1.0 was approved by Sayed; amendments in versions 1.1, 1.2, and 1.3 are pending his review. Items marked **To be confirmed** must be validated before they become binding requirements.
+> **Document status:** This is a product requirements baseline prepared from the information currently available. Version 1.3 was approved by Sayed on 26 November 2026. Items marked **To be confirmed** must be validated before they become binding requirements.
 
 ---
 
@@ -658,11 +658,11 @@ This PRD defines product expectations, not implementation details. The following
 
 ## 16. Review and approval
 
-This document is a draft until reviewed.
+This PRD v1.3 was approved by Sayed on 26 November 2026. Items marked To be confirmed remain pending validation before the affected requirements are implemented.
 
 | Reviewer | Role | Status | Date |
 |---|---|---|---|
-| Sayed / Metubs | Project and delivery lead | Pending review | — |
+| Sayed / Metubs | Project and delivery lead | Approved | 26 November 2026 |
 | The Skill Academy representative | Business/client approver | Pending client validation | — |
 
 ### Change history

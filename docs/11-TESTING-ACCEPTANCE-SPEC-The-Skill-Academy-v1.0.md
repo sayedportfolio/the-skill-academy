@@ -3,7 +3,7 @@
 
 **Document ID:** TSA-TEST-011  
 **Version:** 1.0  
-**Status:** Draft for Review  
+**Status:** Approved by Sayed
 **Prepared for:** The Skill Academy  
 **Project:** The Skill Academy Website  
 **Platform:** WordPress (confirmed)  
@@ -727,11 +727,11 @@ Do not use this testing document to silently expand Release 1 scope.
 
 ## 21. Approval
 
-This document is a draft until explicitly approved by Sayed.
+This document was approved by Sayed on 26 November 2026. Release approval remains a separate decision and pending test dependencies must be resolved before launch.
 
 | Role | Name | Status | Date |
 |---|---|---|---|
-| Project approval authority | Sayed | Pending | Pending |
+| Project approval authority | Sayed | Approved | 26 November 2026 |
 | Development / documentation | Metubs | Prepared | 26 November 2026 |
 
 **End of Document 11 — Testing & Acceptance Specification v1.0**

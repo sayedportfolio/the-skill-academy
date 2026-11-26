@@ -6,9 +6,9 @@
 | Document ID | 05 |
 | Version | 1.0 |
 | Date | 24 November 2026 |
-| Status | Draft for review |
+| Status | Approved by Sayed |
 | Prepared by | Metubs |
-| Approval | Pending Sayed's review |
+| Approval | Approved by Sayed on 26 November 2026 |
 
 ---
 
@@ -333,7 +333,7 @@ The CMS is one administrative system for courses, Career & Updates items, instit
 | Role | Name | Status | Date |
 |---|---|---|---|
 | Prepared by | Metubs | Prepared | 24 November 2026 |
-| Project reviewer | Sayed | Pending review | — |
+| Project reviewer | Sayed | Approved | 26 November 2026 |
 | Client validation | The Skill Academy | Pending, if required | — |
 
 ---

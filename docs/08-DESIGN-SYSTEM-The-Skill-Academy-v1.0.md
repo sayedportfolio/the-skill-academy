@@ -8,7 +8,7 @@
 | Document | Design System |
 | Version | 1.0 |
 | Date | 26 November 2026 |
-| Status | Draft for review |
+| Status | Approved by Sayed |
 | Prepared for | The Skill Academy |
 | Prepared by | Metubs |
 | Depends on | Approved BRD v1.0, PRD v1.3, SRS v1.3, Sitemap v1.3, User Flows v1.0, Content Specification v1.0, UI/UX Specification v1.1 |
@@ -523,7 +523,7 @@ Approval does not confirm that pending assets have been supplied, fonts have bee
 
 | Reviewer | Role | Status | Date |
 |---|---|---|---|
-| Sayed | Project and delivery lead | Pending review | — |
+| Sayed | Project and delivery lead | Approved | 26 November 2026 |
 
 ## 19. Version history
 

@@ -6,7 +6,7 @@
 | Document ID | TSA-DATA-010 |
 | Version | 1.0 |
 | Prepared on | 26 November 2026 |
-| Status | Draft for review — awaiting Sayed's approval |
+| Status | Approved by Sayed |
 | Prepared by | Metubs |
 | Project reviewer | Sayed |
 | Product | The Skill Academy Website |
@@ -893,7 +893,7 @@ Approval does not mean that pending business information, hosting details, priva
 
 | Reviewer | Role | Status | Date |
 |---|---|---|---|
-| Sayed | Project and delivery lead | Pending review | — |
+| Sayed | Project and delivery lead | Approved | 26 November 2026 |
 | The Skill Academy representative | Business validation, where required | Pending | — |
 
 ### Change history
