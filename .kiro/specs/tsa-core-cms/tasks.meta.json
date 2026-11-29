@@ -1,0 +1,146 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Create `admin/class-tsa-admin-constants.php` — shared status constants": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774718257
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775028402
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775083862
+      }
+    ],
+    "2. Create `admin/class-tsa-meta-box-base.php` — abstract base class": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774718425
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775088971
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775183006
+      }
+    ],
+    "3. Create `admin/meta-boxes/class-tsa-course-meta-box.php`": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774718579
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775188747
+      }
+    ],
+    "4. Create `admin/meta-boxes/class-tsa-job-meta-box.php`": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774718845
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775193728
+      }
+    ],
+    "5. Create `admin/meta-boxes/class-tsa-opportunity-meta-box.php`": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774718988
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775199029
+      }
+    ],
+    "6. Create `admin/meta-boxes/class-tsa-news-meta-box.php`": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774719142
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775203201
+      }
+    ],
+    "7. Create `admin/meta-boxes/class-tsa-article-meta-box.php`": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774719338
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775209152
+      }
+    ],
+    "8. Create `admin/meta-boxes/class-tsa-announcement-meta-box.php`": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774719430
+      },
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795775214519
+      }
+    ],
+    "9. Checkpoint — verify meta boxes load without fatal errors": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774719507
+      }
+    ],
+    "10. Create `admin/class-tsa-admin-columns.php`": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774719584
+      }
+    ],
+    "11. Create `admin/class-tsa-admin-notices.php`": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774719778
+      }
+    ],
+    "12. Update `tsa-core.php` to load admin classes": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774719855
+      }
+    ],
+    "13. Final checkpoint — full admin layer verification": [
+      {
+        "executionId": "ca375d75-4ca4-4673-82e9-c170a592ebf2",
+        "chatSessionId": "sess_474e2704-1f86-46c6-9a65-68801f5d9fe4",
+        "timestamp": 1795774719928
+      }
+    ]
+  }
+}

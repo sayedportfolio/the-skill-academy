@@ -52,3 +52,36 @@ function tsa_page_title() {
 	}
 	return get_bloginfo( 'name' );
 }
+
+/**
+ * Returns a CSS badge class for the current post type.
+ * Used for styling badges in career cards and similar contexts.
+ */
+function tsa_get_post_type_badge_class(): string {
+	$post_type = get_post_type();
+	$classes   = [
+		'tsa_course'       => 'course',
+		'tsa_job'          => 'job',
+		'tsa_opportunity'  => 'opportunity',
+		'tsa_news'         => 'news',
+		'tsa_article'      => 'article',
+		'tsa_announcement' => 'announcement',
+	];
+	return isset( $classes[ $post_type ] ) ? $classes[ $post_type ] : 'default';
+}
+
+/**
+ * Returns the human-readable label for the current post type.
+ */
+function tsa_get_post_type_label(): string {
+	$post_type = get_post_type();
+	$labels    = [
+		'tsa_course'       => __( 'Course', 'tsa-theme' ),
+		'tsa_job'          => __( 'Job', 'tsa-theme' ),
+		'tsa_opportunity'  => __( 'Opportunity', 'tsa-theme' ),
+		'tsa_news'         => __( 'News', 'tsa-theme' ),
+		'tsa_article'      => __( 'Article', 'tsa-theme' ),
+		'tsa_announcement' => __( 'Announcement', 'tsa-theme' ),
+	];
+	return isset( $labels[ $post_type ] ) ? $labels[ $post_type ] : get_post_type_object( $post_type )->label ?? '';
+}
