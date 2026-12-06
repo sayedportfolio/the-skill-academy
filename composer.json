@@ -1,0 +1,19 @@
+{
+    "name": "the-skill-academy/test-suite",
+    "description": "PHPUnit + Eris test suite for The Skill Academy website (dev tooling only).",
+    "license": "UNLICENSED",
+    "require-dev": {
+        "phpunit/phpunit": "^9.6",
+        "giorgiosironi/eris": "^0.13"
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.12"
+        }
+    },
+    "autoload": {
+        "files": [
+            "tests/bootstrap.php"
+        ]
+    }
+}

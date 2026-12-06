@@ -69,7 +69,28 @@ function tsa_enqueue_assets() {
 		'tsa-theme-style',
 		get_stylesheet_uri(),
 		array(),
-		TSA_THEME_VERSION
+		filemtime( TSA_THEME_DIR . '/style.css' )
+	);
+
+	wp_enqueue_style(
+		'tsa-theme-layout',
+		TSA_THEME_URL . '/assets/css/layout.css',
+		array( 'tsa-theme-style' ),
+		filemtime( TSA_THEME_DIR . '/assets/css/layout.css' )
+	);
+
+	wp_enqueue_style(
+		'tsa-theme-components',
+		TSA_THEME_URL . '/assets/css/components.css',
+		array( 'tsa-theme-layout' ),
+		filemtime( TSA_THEME_DIR . '/assets/css/components.css' )
+	);
+
+	wp_enqueue_style(
+		'tsa-theme-accessibility',
+		TSA_THEME_URL . '/assets/css/utilities/accessibility.css',
+		array( 'tsa-theme-components' ),
+		filemtime( TSA_THEME_DIR . '/assets/css/utilities/accessibility.css' )
 	);
 
 	// Main JavaScript (defer)
@@ -77,9 +98,43 @@ function tsa_enqueue_assets() {
 		'tsa-theme-main',
 		TSA_THEME_URL . '/assets/js/main.js',
 		array(),
-		TSA_THEME_VERSION,
+		filemtime( TSA_THEME_DIR . '/assets/js/main.js' ),
 		array( 'strategy' => 'defer', 'in_footer' => true )
 	);
+	// English interface font (Inter) — approved design system
+	wp_enqueue_style(
+		'tsa-inter-font',
+		'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap',
+		array(),
+		'1.0.0'
+	);
+
+	// Bengali font for bilingual support
+	wp_enqueue_style(
+		'tsa-bengali-font',
+		'https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap',
+		array( 'tsa-inter-font' ),
+		'1.0.0'
+	);
+
+	// Conditional form stylesheet for pages with enquiry forms
+	if ( is_page('contact') || is_singular( array( 'tsa_course', 'tsa_article' ) ) ) {
+		wp_enqueue_style(
+			'tsa-form-style',
+			get_template_directory_uri() . '/assets/css/components/form.css',
+			array( 'tsa-theme-style' ),
+			filemtime( TSA_THEME_DIR . '/assets/css/components/form.css' )
+		);
+
+		// Enquiry form AJAX handler
+		wp_enqueue_script(
+			'tsa-enquiry-form',
+			get_template_directory_uri() . '/assets/js/enquiry-form.js',
+			array(),
+			TSA_THEME_VERSION,
+			array( 'strategy' => 'defer', 'in_footer' => true )
+		);
+	}
 }
 add_action( 'wp_enqueue_scripts', 'tsa_enqueue_assets' );
 
@@ -89,3 +144,6 @@ add_action( 'wp_enqueue_scripts', 'tsa_enqueue_assets' );
 
 require_once TSA_THEME_DIR . '/inc/template-functions.php';
 require_once TSA_THEME_DIR . '/inc/template-tags.php';
+require_once TSA_THEME_DIR . '/inc/career-updates.php';
+require_once TSA_THEME_DIR . '/inc/customizer.php';
+require_once TSA_THEME_DIR . '/inc/template-loader.php';

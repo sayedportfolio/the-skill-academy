@@ -1,0 +1,337 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Create `assets/css/components/form.css` — form styles": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947478984
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947490287
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947768568
+      }
+    ],
+    "2. Implement `class-tsa-enquiry-settings.php` — admin settings page": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947479149
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947775449
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947938810
+      }
+    ],
+    "3.1 Implement `register()` and `handle_submission()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947479318
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947782482
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947937530
+      }
+    ],
+    "3.2 Implement `verify_nonce()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947479402
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947945939
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795948077378
+      }
+    ],
+    "3.3 Implement `check_honeypot()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947479484
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947953735
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795948077551
+      }
+    ],
+    "3.4 Implement `validate_fields()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947479576
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795948085673
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795948204666
+      }
+    ],
+    "3.5 Write property test for `validate_fields()` — Phone pattern (Property 2)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947479690
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795948213613
+      }
+    ],
+    "3.6 Write property test for `validate_fields()` — Name length (Property 4)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947479828
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795948221123
+      }
+    ],
+    "3.7 Write property test for `validate_fields()` — Message length (Property 5)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947479946
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795948228578
+      }
+    ],
+    "3.8 Write example unit tests for `validate_fields()` and JSON response shape (Property 9)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480044
+      },
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795948236195
+      }
+    ],
+    "3.9 Implement `check_rate_limit()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480128
+      }
+    ],
+    "3.10 Write property test for `check_rate_limit()` — universal IP constraint (Property 6)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480222
+      }
+    ],
+    "3.11 Write example unit tests for `check_honeypot()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480300
+      }
+    ],
+    "3.12 Implement `resolve_recipient()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480383
+      }
+    ],
+    "3.13 Implement `build_email_body()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480467
+      }
+    ],
+    "3.14 Implement `deliver()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480548
+      }
+    ],
+    "3.15 Write example unit tests for `resolve_recipient()` and `deliver()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480626
+      }
+    ],
+    "3.16 Implement `log_debug()`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480700
+      }
+    ],
+    "4. Checkpoint — plugin side complete": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947480779
+      }
+    ],
+    "5. Wire `class-tsa-enquiry-settings.php` into the plugin loader": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947481075
+      }
+    ],
+    "6.1 Implement context detection and variable setup": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947481308
+      }
+    ],
+    "6.2 Render the form markup": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947481412
+      }
+    ],
+    "6.3 Write integration test for template rendering — course select ordering (Property 1)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947481525
+      }
+    ],
+    "6.4 Write integration tests for form field presence and hidden field values (Property 8)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947481614
+      }
+    ],
+    "7.1 Implement module initialisation and form scoping": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947481699
+      }
+    ],
+    "7.2 Implement client-side validation (State 2)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947481785
+      }
+    ],
+    "7.3 Implement the submitting state (State 3) and AJAX dispatch": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947481909
+      }
+    ],
+    "7.4 Implement success state (State 4)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947482043
+      }
+    ],
+    "7.5 Implement error state (State 5) — field errors, summary errors, network failures": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947482121
+      }
+    ],
+    "7.6 Write Jest + fast-check property test — value preservation (Property 3)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947482193
+      }
+    ],
+    "7.7 Write Jest + fast-check property test — Phone pattern (Property 2, JS side)": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947482265
+      }
+    ],
+    "7.8 Write Jest example tests for all five UI states and reduced-motion handling": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947482345
+      }
+    ],
+    "8. Checkpoint — theme assets complete": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947482421
+      }
+    ],
+    "9. Add conditional asset enqueue to `functions.php`": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947482495
+      }
+    ],
+    "10. Write example unit test for settings page": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947482573
+      }
+    ],
+    "11. Final checkpoint — full test suite": [
+      {
+        "executionId": "eddbb745-f79a-4f46-a8c3-78266d694a5e",
+        "chatSessionId": "sess_5b3b3fd0-93da-46ae-82e3-72bfaa9932af",
+        "timestamp": 1795947482651
+      }
+    ]
+  }
+}

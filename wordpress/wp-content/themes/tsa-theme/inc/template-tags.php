@@ -8,7 +8,6 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-
 /**
  * Output the global site header.
  * Includes logo, primary navigation, and mobile drawer trigger.

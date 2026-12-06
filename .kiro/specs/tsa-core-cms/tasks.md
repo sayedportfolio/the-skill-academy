@@ -106,7 +106,7 @@ Language: PHP (WordPress plugin, following WordPress Coding Standards).
   - Implement `save_meta()` — `pre_save_checks()` guard, then: `sanitize_course_id()` for `_tsa_announcement_course_id`, `sanitize_date()` for the three date fields, `sanitize_textarea()` for contact, `sanitize_text()` / `sanitize_textarea()` for SEO fields.
   - _Requirements: 1.1, 1.7, 1.9, 1.10, 2.4, 2.6, 2.7, 3.1–3.11, 3.9, 4.1–4.5, 17.2, 18.1, 18.2_
 
-- [~] 9. Checkpoint — verify meta boxes load without fatal errors
+- [x] 9. Checkpoint — verify meta boxes load without fatal errors
   - Activate the plugin on a local WordPress install and confirm wp-admin loads without a fatal error or white screen.
   - Open each of the six CPT edit screens and confirm the expected meta box sections appear with no PHP warnings in `debug.log`.
   - Confirm the `tsa_course` edit screen has no fee-related input, label, or placeholder text anywhere.
@@ -185,7 +185,7 @@ Language: PHP (WordPress plugin, following WordPress Coding Standards).
   - Do not modify `tsa_core_activate()`, `tsa_core_deactivate()`, any constants, or any existing `includes/` require_once calls.
   - _Requirements: 17.1, 17.4, 17.5_
 
-- [~] 13. Final checkpoint — full admin layer verification
+- [x] 13. Final checkpoint — full admin layer verification
   - Confirm the plugin activates cleanly on a local WordPress install with no fatal errors, deprecation notices, or entries in `debug.log`.
   - Verify no admin class files are included on a public frontend page load (add temporary `error_log` statements or use Query Monitor to inspect included files, then remove any temporary code).
   - Confirm REST API requests for each CPT (`/wp-json/wp/v2/{route}`) do not return any TSA meta key values.

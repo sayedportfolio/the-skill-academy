@@ -18,6 +18,11 @@ get_header(); ?>
 			<?php endif; ?>
 		</header>
 
+	</div>
+
+	<?php get_template_part( 'template-parts/sections/institute-intro' ); ?>
+
+	<div class="tsa-container">
 		<div class="tsa-page-content">
 			<?php while ( have_posts() ) : the_post(); ?>
 				<?php the_content(); ?>

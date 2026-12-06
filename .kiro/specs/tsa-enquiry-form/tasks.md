@@ -13,7 +13,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
 
 ## Tasks
 
-- [ ] 1. Create `assets/css/components/form.css` — form styles
+- [x] 1. Create `assets/css/components/form.css` — form styles
   - Create the directory `wordpress/wp-content/themes/tsa-theme/assets/css/components/`.
   - Create `form.css` with all ten logical sections described in the design: form container,
     field groups, labels (required asterisk via `--tsa-color-coral`), input/select/textarea
@@ -31,7 +31,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
     animation with an `opacity` pulse or static ellipsis.
   - _Requirements: 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 8.3, 8.7_
 
-- [ ] 2. Implement `class-tsa-enquiry-settings.php` — admin settings page
+- [x] 2. Implement `class-tsa-enquiry-settings.php` — admin settings page
   - Create `wordpress/wp-content/plugins/tsa-core/includes/enquiry/class-tsa-enquiry-settings.php`.
   - Define class `TSA_Enquiry_Settings` with a public static `register()` method that hooks
     `admin_menu` to `register_settings_page` and `admin_init` to `register_fields`.
@@ -58,7 +58,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
   - Restructure `TSA_Enquiry` with one public static method (`register`) and the following
     private static methods called in pipeline order from `handle_submission`:
 
-  - [ ] 3.1 Implement `register()` and `handle_submission()`
+  - [x] 3.1 Implement `register()` and `handle_submission()`
     - `register()`: hooks `wp_ajax_nopriv_tsa_submit_enquiry` and `wp_ajax_tsa_submit_enquiry`
       to `handle_submission`. Remove the existing no-op body. Retain the `TSA_Enquiry::register()`
       call at the end of the file.
@@ -68,19 +68,19 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       successful delivery when `WP_DEBUG` is true.
     - _Requirements: 3.1, 3.5, 3.8, 10.4, 10.5_
 
-  - [ ] 3.2 Implement `verify_nonce()`
+  - [x] 3.2 Implement `verify_nonce()`
     - Call `check_ajax_referer('tsa_enquiry_submit', '_tsa_nonce')` as the absolute first action
       before any `$_POST` reads. On failure, set HTTP status 403 and exit via
       `wp_send_json_error(['message' => '...'], 403)`.
     - _Requirements: 3.1, 11.3_
 
-  - [ ] 3.3 Implement `check_honeypot()`
+  - [x] 3.3 Implement `check_honeypot()`
     - Read `$_POST['tsa_website_check']` via `sanitize_text_field`. If non-empty, call
       `wp_send_json_success(['message' => '...'])` and exit without delivery — the success shape
       prevents bots from distinguishing this from a real submission.
     - _Requirements: 4.1, 11.6_
 
-  - [ ] 3.4 Implement `validate_fields()`
+  - [x] 3.4 Implement `validate_fields()`
     - Sanitize and validate all fields in one method; return an array of validated values on success
       or an array keyed by field name containing error strings on failure.
     - **Name**: `sanitize_text_field`; non-empty; max 100 characters after sanitization.
@@ -95,7 +95,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       proceeding to delivery.
     - _Requirements: 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 11.1, 11.7_
 
-  - [ ]* 3.5 Write property test for `validate_fields()` — Phone pattern (Property 2)
+  - [ ] 3.5 Write property test for `validate_fields()` — Phone pattern (Property 2)
     - **Property 2: Phone validation is universal**
     - **Validates: Requirements 2.3, 3.3**
     - File: `tests/unit/test-tsa-enquiry-validation.php` using Eris.
@@ -104,7 +104,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       other string is rejected with an error keyed to `phone`.
     - Tag: `Feature: tsa-enquiry-form, Property 2: Phone validation is universal`
 
-  - [ ]* 3.6 Write property test for `validate_fields()` — Name length (Property 4)
+  - [ ] 3.6 Write property test for `validate_fields()` — Name length (Property 4)
     - **Property 4: Name field server-side length enforcement**
     - **Validates: Requirements 3.2**
     - File: `tests/unit/test-tsa-enquiry-validation.php` using Eris.
@@ -113,7 +113,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       is accepted.
     - Tag: `Feature: tsa-enquiry-form, Property 4: Name field server-side length enforcement`
 
-  - [ ]* 3.7 Write property test for `validate_fields()` — Message length (Property 5)
+  - [ ] 3.7 Write property test for `validate_fields()` — Message length (Property 5)
     - **Property 5: Message field server-side length enforcement**
     - **Validates: Requirements 3.6**
     - File: `tests/unit/test-tsa-enquiry-validation.php` using Eris.
@@ -122,7 +122,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       fewer is accepted as a valid (optional) Message.
     - Tag: `Feature: tsa-enquiry-form, Property 5: Message field server-side length enforcement`
 
-  - [ ]* 3.8 Write example unit tests for `validate_fields()` and JSON response shape (Property 9)
+  - [ ] 3.8 Write example unit tests for `validate_fields()` and JSON response shape (Property 9)
     - **Property 9: JSON response structure is always valid**
     - **Validates: Requirements 3.7, 3.8**
     - File: `tests/unit/test-tsa-enquiry-validation.php` using PHPUnit.
@@ -144,7 +144,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       via a filter, per the security decisions in the design.
     - _Requirements: 4.2, 4.3, 4.4_
 
-  - [ ]* 3.10 Write property test for `check_rate_limit()` — universal IP constraint (Property 6)
+  - [ ] 3.10 Write property test for `check_rate_limit()` — universal IP constraint (Property 6)
     - **Property 6: Rate limiting universal IP constraint**
     - **Validates: Requirements 4.2**
     - File: `tests/unit/test-tsa-enquiry-spam.php` using Eris.
@@ -153,7 +153,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       is attempted.
     - Tag: `Feature: tsa-enquiry-form, Property 6: Rate limiting universal IP constraint`
 
-  - [ ]* 3.11 Write example unit tests for `check_honeypot()`
+  - [ ] 3.11 Write example unit tests for `check_honeypot()`
     - File: `tests/unit/test-tsa-enquiry-spam.php` using PHPUnit.
     - Assert that a non-empty honeypot value returns a `wp_send_json_success`-shaped response
       without invoking `wp_mail`.
@@ -179,7 +179,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
     - If `wp_mail` returns `true`, call `wp_send_json_success(['message' => 'Thank you. We have received your enquiry and will be in touch.'])`.
     - _Requirements: 6.1, 6.2, 6.3, 6.4, 13.2, 13.3_
 
-  - [ ]* 3.15 Write example unit tests for `resolve_recipient()` and `deliver()`
+  - [ ] 3.15 Write example unit tests for `resolve_recipient()` and `deliver()`
     - File: `tests/unit/test-tsa-enquiry-delivery.php` using PHPUnit.
     - Register a `pre_wp_mail` or `phpmailer_init` stub before each test; assert no real email is
       dispatched.
@@ -247,7 +247,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
     - Use `esc_html()`, `esc_attr()`, and `esc_url()` at every output point.
     - _Requirements: 1.1–1.10, 8.1, 8.2, 8.3, 8.7, 8.8, 13.1, 13.4_
 
-  - [ ]* 6.3 Write integration test for template rendering — course select ordering (Property 1)
+  - [ ] 6.3 Write integration test for template rendering — course select ordering (Property 1)
     - **Property 1: Course select alphabetical ordering**
     - **Validates: Requirements 1.5**
     - File: `tests/unit/test-enquiry-form-template.php` using PHPUnit + Eris and WP_UnitTestCase.
@@ -256,7 +256,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       ascending alphabetical order after the default "— Select a course —" option.
     - Tag: `Feature: tsa-enquiry-form, Property 1: Course select alphabetical ordering`
 
-  - [ ]* 6.4 Write integration tests for form field presence and hidden field values (Property 8)
+  - [ ] 6.4 Write integration tests for form field presence and hidden field values (Property 8)
     - **Property 8: All form controls have programmatic labels**
     - **Validates: Requirements 1.1, 8.2**
     - File: `tests/unit/test-enquiry-form-template.php` using PHPUnit + WP_UnitTestCase.
@@ -320,7 +320,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
     - Preserve Name, Phone, and Message field values in all error sub-cases.
     - _Requirements: 7.5, 7.6, 7.7, 7.8, 7.9, 8.4, 8.5_
 
-  - [ ]* 7.6 Write Jest + fast-check property test — value preservation (Property 3)
+  - [ ] 7.6 Write Jest + fast-check property test — value preservation (Property 3)
     - **Property 3: Valid field values survive a submission error**
     - **Validates: Requirements 2.8, 7.9**
     - File: `tests/js/enquiry.test.js` using Jest + fast-check and jsdom.
@@ -330,7 +330,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       inputs are unchanged.
     - Tag: `Feature: tsa-enquiry-form, Property 3: Valid field values survive a submission error`
 
-  - [ ]* 7.7 Write Jest + fast-check property test — Phone pattern (Property 2, JS side)
+  - [ ] 7.7 Write Jest + fast-check property test — Phone pattern (Property 2, JS side)
     - **Property 2: Phone validation is universal (JS)**
     - **Validates: Requirements 2.3**
     - File: `tests/js/enquiry.test.js` using Jest + fast-check.
@@ -339,7 +339,7 @@ and fast-check (JavaScript); unit/integration tests use PHPUnit and Jest.
       contain only allowed characters; all others are rejected.
     - Tag: `Feature: tsa-enquiry-form, Property 2: Phone validation is universal`
 
-  - [ ]* 7.8 Write Jest example tests for all five UI states and reduced-motion handling
+  - [ ] 7.8 Write Jest example tests for all five UI states and reduced-motion handling
     - File: `tests/js/enquiry.test.js` using Jest + jsdom + jest-fetch-mock.
     - Cover: idle initial state; validation failure moves focus to first error; submitting state
       disables button and sets `aria-busy`; success response hides form and reveals success region;

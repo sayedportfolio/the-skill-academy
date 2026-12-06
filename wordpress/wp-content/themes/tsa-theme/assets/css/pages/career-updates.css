@@ -1,0 +1,1082 @@
+/**
+ * TSA Theme — Career & Updates Styles
+ *
+ * CSS custom properties (var(--tsa-*)) used for all brand colours.
+ * BEM class names with tsa-cu-* prefix.
+ * Respects prefers-reduced-motion.
+ *
+ * @package TSA_Theme
+ */
+
+/* ==========================================================================
+   1. Hub Layout
+   ========================================================================== */
+
+.tsa-cu-hub {
+	--tsa-cu-hub-gap: var(--tsa-spacing-lg);
+}
+
+.tsa-cu-hub__category-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--tsa-spacing-sm);
+	margin-bottom: var(--tsa-cu-hub-gap);
+	padding: var(--tsa-spacing-md) 0;
+	border-bottom: 1px solid var(--tsa-color-border);
+}
+
+.tsa-cu-hub__category-link {
+	display: inline-flex;
+	align-items: center;
+	padding: var(--tsa-spacing-xs) var(--tsa-spacing-md);
+	font-size: var(--tsa-font-size-sm);
+	font-weight: 600;
+	color: var(--tsa-color-teal-ink);
+	background: var(--tsa-color-light-aqua-10);
+	border-radius: var(--tsa-radius-full);
+	text-decoration: none;
+	transition: background-color var(--tsa-transition-fast), color var(--tsa-transition-fast);
+}
+
+.tsa-cu-hub__category-link:hover,
+.tsa-cu-hub__category-link:focus {
+	color: var(--tsa-color-white);
+	background: var(--tsa-color-teal-ink);
+	outline: none;
+}
+
+.tsa-cu-hub__category-link:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+}
+
+.tsa-cu-hub__section {
+	margin-bottom: var(--tsa-cu-hub-gap);
+}
+
+.tsa-cu-hub__section-header {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: var(--tsa-spacing-sm);
+	margin-bottom: var(--tsa-spacing-md);
+}
+
+.tsa-cu-hub__section-title {
+	font-size: var(--tsa-text-h2);
+	font-weight: 700;
+	color: var(--tsa-color-teal-ink);
+	margin: 0;
+}
+
+.tsa-cu-hub__view-all {
+	font-size: var(--tsa-font-size-sm);
+	font-weight: 600;
+	color: var(--tsa-color-teal-ink);
+	text-decoration: none;
+	transition: color var(--tsa-transition-fast);
+}
+
+.tsa-cu-hub__view-all:hover,
+.tsa-cu-hub__view-all:focus {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: underline;
+}
+
+.tsa-cu-hub__view-all:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+	border-radius: var(--tsa-radius-sm);
+}
+
+.tsa-cu-hub__empty {
+	font-size: var(--tsa-font-size-base);
+	color: var(--tsa-color-text-muted);
+	margin: var(--tsa-spacing-lg) 0;
+	text-align: center;
+}
+
+/* ==========================================================================
+   2. Archive Listing Layout
+   ========================================================================== */
+
+.tsa-cu-archive {
+	--tsa-cu-archive-gap: var(--tsa-spacing-lg);
+}
+
+.tsa-cu-archive__header {
+	margin-bottom: var(--tsa-cu-archive-gap);
+	padding-bottom: var(--tsa-spacing-md);
+	border-bottom: 1px solid var(--tsa-color-border);
+}
+
+.tsa-cu-archive__title {
+	font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+	font-weight: 700;
+	color: var(--tsa-color-teal-ink);
+	margin: 0 0 var(--tsa-spacing-xs);
+}
+
+.tsa-cu-archive__description {
+	font-size: var(--tsa-font-size-base);
+	color: var(--tsa-color-text-muted);
+	margin: 0;
+	max-width: 60ch;
+}
+
+.tsa-cu-archive__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+	gap: var(--tsa-cu-archive-gap);
+}
+
+.tsa-cu-archive__empty {
+	font-size: var(--tsa-font-size-base);
+	color: var(--tsa-color-text-muted);
+	margin: var(--tsa-spacing-xl) 0;
+	text-align: center;
+	grid-column: 1 / -1;
+}
+
+/* ==========================================================================
+   3. Item Card Styles
+   ========================================================================== */
+
+.tsa-cu-card {
+	display: flex;
+	flex-direction: column;
+	background: var(--tsa-color-white);
+	border: 1px solid var(--tsa-color-border);
+	border-radius: var(--tsa-radius-lg);
+	padding: var(--tsa-spacing-md);
+	transition: box-shadow var(--tsa-transition-normal), border-color var(--tsa-transition-normal);
+}
+
+.tsa-cu-card:hover {
+	box-shadow: var(--tsa-shadow-md);
+	border-color: var(--tsa-color-light-aqua);
+}
+
+.tsa-cu-card__type-label {
+	display: inline-block;
+	margin-bottom: var(--tsa-spacing-xs);
+}
+
+.tsa-cu-card__title {
+	font-size: var(--tsa-text-h3);
+	font-weight: 700;
+	line-height: 1.3;
+	margin: 0 0 var(--tsa-spacing-sm);
+}
+
+.tsa-cu-card__title-link {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: none;
+	transition: color var(--tsa-transition-fast);
+}
+
+.tsa-cu-card__title-link:hover,
+.tsa-cu-card__title-link:focus {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: underline;
+}
+
+.tsa-cu-card__title-link:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+	border-radius: var(--tsa-radius-sm);
+}
+
+.tsa-cu-card__excerpt {
+	font-size: var(--tsa-font-size-sm);
+	line-height: 1.5;
+	color: var(--tsa-color-text-muted);
+	margin: 0 0 var(--tsa-spacing-md);
+	flex: 1;
+	display: -webkit-box;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+.tsa-cu-card__meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--tsa-spacing-sm);
+	margin-bottom: var(--tsa-spacing-sm);
+	font-size: var(--tsa-font-size-xs);
+	color: var(--tsa-color-text-muted);
+}
+
+.tsa-cu-card__date {
+	white-space: nowrap;
+}
+
+.tsa-cu-card__deadline {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--tsa-spacing-xxs);
+	padding: var(--tsa-spacing-xxs) var(--tsa-spacing-xs);
+	font-weight: 600;
+	color: var(--tsa-color-gray-800);
+	background: var(--tsa-color-warm-cream);
+	border-radius: var(--tsa-radius-full);
+	white-space: nowrap;
+}
+
+.tsa-cu-card__deadline--overdue {
+	color: var(--tsa-color-gray-800);
+	background: var(--tsa-color-coral);
+}
+
+.tsa-cu-card__source {
+	font-style: italic;
+}
+
+.tsa-cu-card__read-more {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--tsa-spacing-xxs);
+	font-size: var(--tsa-font-size-sm);
+	font-weight: 600;
+	color: var(--tsa-color-teal-ink);
+	text-decoration: none;
+	transition: color var(--tsa-transition-fast), gap var(--tsa-transition-fast);
+	margin-top: auto;
+}
+
+.tsa-cu-card__read-more:hover,
+.tsa-cu-card__read-more:focus {
+	color: var(--tsa-color-teal-ink);
+	gap: var(--tsa-spacing-xs);
+}
+
+.tsa-cu-card__read-more:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+	border-radius: var(--tsa-radius-sm);
+}
+
+/* ==========================================================================
+   4. Source Attribution Styles
+   ========================================================================== */
+
+.tsa-cu-source {
+	display: flex;
+	align-items: center;
+	gap: var(--tsa-spacing-xs);
+	font-size: var(--tsa-font-size-sm);
+	color: var(--tsa-color-text-muted);
+	margin-top: var(--tsa-spacing-md);
+	padding-top: var(--tsa-spacing-md);
+	border-top: 1px solid var(--tsa-color-border);
+}
+
+.tsa-cu-source__label {
+	font-weight: 600;
+	color: var(--tsa-color-text);
+}
+
+.tsa-cu-source__link {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: none;
+	transition: color var(--tsa-transition-fast);
+}
+
+.tsa-cu-source__link:hover,
+.tsa-cu-source__link:focus {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: underline;
+}
+
+.tsa-cu-source__link:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+	border-radius: var(--tsa-radius-sm);
+}
+
+.tsa-cu-source__name {
+	font-style: italic;
+}
+
+.tsa-cu-source-type {
+	display: flex;
+	align-items: center;
+	gap: var(--tsa-spacing-xs);
+	font-size: var(--tsa-font-size-sm);
+	color: var(--tsa-color-text-muted);
+	margin-top: var(--tsa-spacing-xs);
+}
+
+.tsa-cu-source-type__label {
+	font-weight: 600;
+	color: var(--tsa-color-text);
+}
+
+.tsa-cu-source-type__value {
+	color: var(--tsa-color-teal-ink);
+}
+
+.tsa-cu-verification {
+	display: flex;
+	align-items: center;
+	gap: var(--tsa-spacing-xs);
+	font-size: var(--tsa-font-size-sm);
+	color: var(--tsa-color-text-muted);
+	margin-top: var(--tsa-spacing-xs);
+}
+
+.tsa-cu-verification__label {
+	font-weight: 600;
+	color: var(--tsa-color-text);
+}
+
+.tsa-cu-verification__value {
+	color: var(--tsa-color-teal-ink);
+}
+
+/* ==========================================================================
+   5. Share Buttons
+   ========================================================================== */
+
+.tsa-cu-share {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--tsa-spacing-sm);
+	margin-top: var(--tsa-spacing-md);
+	padding-top: var(--tsa-spacing-md);
+	border-top: 1px solid var(--tsa-color-border);
+}
+
+.tsa-cu-share__label {
+	font-weight: 600;
+	font-size: var(--tsa-font-size-sm);
+	color: var(--tsa-color-text);
+	white-space: nowrap;
+}
+
+.tsa-cu-share__list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--tsa-spacing-xs);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.tsa-cu-share__item {
+	display: flex;
+}
+
+.tsa-cu-share__btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	border-radius: var(--tsa-radius-full);
+	border: 1px solid var(--tsa-color-border);
+	background: var(--tsa-color-white);
+	color: var(--tsa-color-teal-ink);
+	text-decoration: none;
+	transition: background-color var(--tsa-transition-fast), border-color var(--tsa-transition-fast), color var(--tsa-transition-fast), transform var(--tsa-transition-fast);
+}
+
+.tsa-cu-share__btn:hover,
+.tsa-cu-share__btn:focus {
+	background: var(--tsa-color-teal-ink);
+	border-color: var(--tsa-color-teal-ink);
+	color: var(--tsa-color-white);
+	transform: translateY(-2px);
+}
+
+.tsa-cu-share__btn:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+}
+
+.tsa-cu-share__btn--copy {
+	cursor: pointer;
+}
+
+.tsa-cu-share__btn--copy:focus {
+	background: var(--tsa-color-teal-ink);
+	border-color: var(--tsa-color-teal-ink);
+	color: var(--tsa-color-white);
+}
+
+.tsa-cu-share__btn svg {
+	width: 20px;
+	height: 20px;
+}
+
+.tsa-cu-share__confirmation {
+	min-width: 100px;
+	font-size: var(--tsa-font-size-sm);
+	color: var(--tsa-color-teal-ink);
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+/* ==========================================================================
+   6. Single-Post Detail Layout
+   ========================================================================== */
+
+.tsa-cu-detail {
+	--tsa-cu-detail-gap: var(--tsa-spacing-xl);
+}
+
+.tsa-cu-detail__header {
+	margin-bottom: var(--tsa-cu-detail-gap);
+}
+
+.tsa-cu-detail__title {
+	font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+	font-weight: 700;
+	line-height: 1.2;
+	color: var(--tsa-color-teal-ink);
+	margin: var(--tsa-spacing-sm) 0;
+}
+
+.tsa-cu-detail__meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--tsa-spacing-md);
+	margin-top: var(--tsa-spacing-md);
+	font-size: var(--tsa-font-size-sm);
+	color: var(--tsa-color-text-muted);
+}
+
+.tsa-cu-detail__meta dt {
+	font-weight: 600;
+	color: var(--tsa-color-text);
+}
+
+.tsa-cu-detail__meta dd {
+	margin: 0;
+}
+
+.tsa-cu-detail__meta a {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: none;
+}
+
+.tsa-cu-detail__meta a:hover,
+.tsa-cu-detail__meta a:focus {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: underline;
+}
+
+.tsa-cu-detail__featured-image {
+	margin-bottom: var(--tsa-cu-detail-gap);
+	border-radius: var(--tsa-radius-lg);
+	overflow: hidden;
+}
+
+.tsa-cu-detail__featured-image img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+.tsa-cu-detail__content {
+	margin-bottom: var(--tsa-cu-detail-gap);
+}
+
+.tsa-cu-detail__excerpt {
+	font-size: var(--tsa-font-size-lg);
+	line-height: 1.6;
+	color: var(--tsa-color-text-muted);
+	border-left: 3px solid var(--tsa-color-light-aqua);
+	padding-left: var(--tsa-spacing-md);
+	margin-bottom: var(--tsa-spacing-lg);
+}
+
+.tsa-cu-detail__content > *:last-child {
+	margin-bottom: 0;
+}
+
+/* Source & Verification Section */
+.tsa-cu-source-section {
+	margin-bottom: var(--tsa-cu-detail-gap);
+}
+
+.tsa-cu-source-section__title {
+	font-size: var(--tsa-text-h3);
+	font-weight: 700;
+	color: var(--tsa-color-teal-ink);
+	margin: 0 0 var(--tsa-spacing-md);
+}
+
+.tsa-cu-source-list {
+	display: grid;
+	grid-template-columns: max-content 1fr;
+	gap: var(--tsa-spacing-sm) var(--tsa-spacing-md);
+	margin: 0;
+	padding: 0;
+}
+
+.tsa-cu-source-list dt {
+	font-weight: 600;
+	color: var(--tsa-color-text);
+}
+
+.tsa-cu-source-list dd {
+	margin: 0;
+}
+
+.tsa-cu-source-list a {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: none;
+}
+
+.tsa-cu-source-list a:hover,
+.tsa-cu-source-list a:focus {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: underline;
+}
+
+/* Expired Notice */
+.tsa-cu-expired-notice {
+	display: flex;
+	align-items: center;
+	gap: var(--tsa-spacing-sm);
+	padding: var(--tsa-spacing-md);
+	margin-bottom: var(--tsa-spacing-lg);
+	border-radius: var(--tsa-radius-md);
+	font-weight: 600;
+}
+
+.tsa-cu-expired-notice--closed,
+.tsa-cu-expired-notice--expired,
+.tsa-cu-expired-notice--withdrawn,
+.tsa-cu-expired-notice--archived {
+	background: var(--tsa-color-warm-cream);
+	border: 1px solid var(--tsa-color-coral);
+	color: var(--tsa-color-gray-800);
+}
+
+.tsa-cu-expired-notice[role="alert"] {
+	animation: tsa-cu-notice-slide-in var(--tsa-transition-normal) ease-out;
+}
+
+@keyframes tsa-cu-notice-slide-in {
+	from {
+		opacity: 0;
+		transform: translateY(-10px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+/* Deadline Warning */
+.tsa-cu-deadline-warning {
+	display: flex;
+	align-items: center;
+	gap: var(--tsa-spacing-sm);
+	padding: var(--tsa-spacing-sm) var(--tsa-spacing-md);
+	margin-bottom: var(--tsa-spacing-lg);
+	background: var(--tsa-color-warm-cream);
+	border: 1px solid var(--tsa-color-coral);
+	border-radius: var(--tsa-radius-md);
+	color: var(--tsa-color-gray-800);
+	font-weight: 600;
+	font-size: var(--tsa-font-size-sm);
+}
+
+/* Official Notice Badge */
+.tsa-cu-official-notice {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--tsa-spacing-xs);
+	padding: var(--tsa-spacing-xs) var(--tsa-spacing-sm);
+	margin-bottom: var(--tsa-spacing-md);
+	font-size: var(--tsa-font-size-sm);
+	font-weight: 700;
+	color: var(--tsa-color-white);
+	background: var(--tsa-color-teal-ink);
+	border-radius: var(--tsa-radius-full);
+}
+
+/* Related Course Link */
+.tsa-cu-related-course {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--tsa-spacing-xs);
+	margin-top: var(--tsa-spacing-md);
+	padding: var(--tsa-spacing-sm) var(--tsa-spacing-md);
+	background: var(--tsa-color-light-aqua-10);
+	border: 1px solid var(--tsa-color-light-aqua);
+	border-radius: var(--tsa-radius-md);
+	color: var(--tsa-color-teal-ink);
+	text-decoration: none;
+	font-weight: 600;
+	transition: background-color var(--tsa-transition-fast), border-color var(--tsa-transition-fast);
+}
+
+.tsa-cu-related-course:hover,
+.tsa-cu-related-course:focus {
+	background: var(--tsa-color-light-aqua);
+	border-color: var(--tsa-color-teal-ink);
+	color: var(--tsa-color-teal-ink);
+}
+
+.tsa-cu-related-course:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+}
+
+/* Contact Section */
+.tsa-cu-contact {
+	margin-top: var(--tsa-spacing-lg);
+	padding: var(--tsa-spacing-lg);
+	background: var(--tsa-color-cream-50);
+	border-radius: var(--tsa-radius-lg);
+}
+
+.tsa-cu-contact__title {
+	font-size: var(--tsa-text-h4);
+	font-weight: 700;
+	color: var(--tsa-color-teal-ink);
+	margin: 0 0 var(--tsa-spacing-sm);
+}
+
+.tsa-cu-contact__text {
+	margin: 0;
+	color: var(--tsa-color-text);
+}
+
+/* References Section */
+.tsa-cu-references {
+	margin-top: var(--tsa-cu-detail-gap);
+	padding-top: var(--tsa-cu-detail-gap);
+	border-top: 1px solid var(--tsa-color-border);
+}
+
+.tsa-cu-references__title {
+	font-size: var(--tsa-text-h3);
+	font-weight: 700;
+	color: var(--tsa-color-teal-ink);
+	margin: 0 0 var(--tsa-spacing-md);
+}
+
+.tsa-cu-references__content {
+	margin: 0;
+}
+
+/* May No Longer Be Current Notice */
+.tsa-cu-may-be-outdated {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--tsa-spacing-sm);
+	padding: var(--tsa-spacing-md);
+	margin-bottom: var(--tsa-spacing-lg);
+	background: var(--tsa-color-warm-cream);
+	border: 1px solid var(--tsa-color-coral);
+	border-radius: var(--tsa-radius-md);
+	color: var(--tsa-color-text);
+	font-size: var(--tsa-font-size-sm);
+}
+
+/* Byline */
+.tsa-cu-byline {
+	display: flex;
+	align-items: center;
+	gap: var(--tsa-spacing-xs);
+	margin-top: var(--tsa-spacing-md);
+	padding-top: var(--tsa-spacing-md);
+	border-top: 1px solid var(--tsa-color-border);
+	font-size: var(--tsa-font-size-sm);
+	color: var(--tsa-color-text-muted);
+}
+
+.tsa-cu-byline__label {
+	font-weight: 600;
+	color: var(--tsa-color-text);
+}
+
+.tsa-cu-byline__name {
+	font-weight: 500;
+}
+
+.tsa-cu-byline__role {
+	font-style: italic;
+}
+
+/* ==========================================================================
+   7. Responsive Breakpoint Rules
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+	.tsa-cu-archive__grid {
+		grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+		gap: var(--tsa-spacing-md);
+	}
+
+}
+
+@media (max-width: 768px) {
+	.tsa-cu-hub__category-nav {
+		gap: var(--tsa-spacing-xs);
+	}
+
+	.tsa-cu-hub__category-link {
+		padding: var(--tsa-spacing-xs) var(--tsa-spacing-sm);
+		font-size: var(--tsa-font-size-xs);
+	}
+
+	.tsa-cu-hub__section-title {
+		font-size: var(--tsa-text-h2);
+	}
+
+	.tsa-cu-archive__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.tsa-cu-detail__meta {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: var(--tsa-spacing-xs);
+	}
+
+	.tsa-cu-source-list {
+		grid-template-columns: 1fr;
+		gap: var(--tsa-spacing-xs) var(--tsa-spacing-sm);
+	}
+
+	.tsa-cu-share {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.tsa-cu-share__list {
+		width: 100%;
+		justify-content: flex-start;
+	}
+
+	.tsa-cu-card__meta {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: var(--tsa-spacing-xs);
+	}
+}
+
+@media (max-width: 480px) {
+	.tsa-cu-card {
+		padding: var(--tsa-spacing-sm);
+	}
+
+	.tsa-cu-card__title {
+		font-size: var(--tsa-text-h3);
+	}
+
+	.tsa-cu-share__btn {
+		width: 44px;
+		height: 44px;
+	}
+
+	.tsa-cu-share__btn svg {
+		width: 18px;
+		height: 18px;
+	}
+}
+
+/* ==========================================================================
+   8. Prefers Reduced Motion Overrides
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+	.tsa-cu-card,
+	.tsa-cu-card__title-link,
+	.tsa-cu-card__read-more,
+	.tsa-cu-hub__category-link,
+	.tsa-cu-hub__view-all,
+	.tsa-cu-source__link,
+	.tsa-cu-detail__meta a,
+	.tsa-cu-source-list a,
+	.tsa-cu-share__btn,
+	.tsa-cu-related-course,
+	.tsa-cu-expired-notice[role="alert"] {
+		transition: none;
+		animation: none;
+	}
+
+	.tsa-cu-share__btn:hover,
+	.tsa-cu-share__btn:focus {
+		transform: none;
+	}
+
+	.tsa-cu-card__read-more:hover,
+	.tsa-cu-card__read-more:focus {
+		gap: var(--tsa-spacing-xxs);
+	}
+}
+
+/* ==========================================================================
+   9. Print Styles
+   ========================================================================== */
+
+@media print {
+	.tsa-cu-share,
+	.tsa-cu-expired-notice,
+	.tsa-cu-deadline-warning,
+	.tsa-cu-may-be-outdated {
+		display: none !important;
+	}
+
+	.tsa-cu-card {
+		break-inside: avoid;
+		border: 1px solid #ccc;
+		box-shadow: none;
+	}
+
+	.tsa-cu-detail__featured-image {
+		break-inside: avoid;
+	}
+}
+
+/* ==========================================================================
+   10. Utility Classes (Badge Reuse)
+   ========================================================================== */
+
+/* Badge modifiers used by career updates */
+.tsa-badge--job {
+	background: var(--tsa-color-teal-ink);
+	color: var(--tsa-color-white);
+}
+
+.tsa-badge--opportunity {
+	background: var(--tsa-color-light-aqua);
+	color: var(--tsa-color-teal-ink);
+}
+
+.tsa-badge--news {
+	background: var(--tsa-color-warm-cream);
+	color: var(--tsa-color-gray-800);
+}
+
+.tsa-badge--article {
+	background: var(--tsa-color-coral);
+	color: var(--tsa-color-gray-800);
+}
+
+.tsa-badge--announcement {
+	background: var(--tsa-color-teal-ink);
+	color: var(--tsa-color-white);
+}
+
+.tsa-badge--status-active {
+	background: var(--tsa-color-teal-ink);
+	color: var(--tsa-color-white);
+}
+
+.tsa-badge--status-closed,
+.tsa-badge--status-expired,
+.tsa-badge--status-withdrawn,
+.tsa-badge--status-archived {
+	background: var(--tsa-color-warm-cream);
+color: var(--tsa-color-gray-800);
+}
+
+.tsa-cu-hub__header .tsa-page-title {
+	font-size: clamp(1.125rem, calc(1.25vw + 0.5rem), 1.5rem);
+}
+
+.tsa-cu-hub__category-nav {
+	gap: var(--tsa-space-3);
+	margin-block-end: clamp(2rem, 4vw, 3rem);
+	padding: var(--tsa-space-4);
+	border: 1px solid rgba(53, 159, 160, 0.14);
+	border-radius: var(--tsa-radius-xl);
+	background: linear-gradient(135deg, rgba(138, 214, 209, 0.16), rgba(255, 240, 197, 0.3));
+}
+
+.tsa-cu-hub__category-link {
+	min-height: 44px;
+	padding: var(--tsa-space-2) var(--tsa-space-4);
+	border: 1px solid rgba(53, 159, 160, 0.16);
+	background: var(--tsa-color-white);
+	font-weight: 600;
+}
+
+.tsa-cu-hub__category-link:hover,
+.tsa-cu-hub__category-link:focus {
+	border-color: var(--tsa-color-teal-ink);
+}
+
+.tsa-cu-hub__section {
+	margin-block: 0 clamp(2.5rem, 5vw, 4rem);
+	padding-block-end: clamp(1.75rem, 3vw, 2.5rem);
+	border-bottom: 1px solid var(--tsa-color-border);
+}
+
+.tsa-cu-hub__section:last-child {
+	margin-block-end: 0;
+	border-bottom: 0;
+}
+
+.tsa-cu-hub__section-header {
+	align-items: center;
+	margin-block-end: var(--tsa-space-6);
+	padding-block-end: var(--tsa-space-3);
+	border-bottom: 2px solid rgba(53, 159, 160, 0.16);
+}
+
+.tsa-cu-hub__section-title {
+	font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+	line-height: var(--tsa-leading-tight);
+}
+
+.tsa-cu-hub__view-all {
+	display: inline-flex;
+	min-height: 44px;
+	align-items: center;
+	gap: var(--tsa-space-2);
+	padding: var(--tsa-space-2) var(--tsa-space-3);
+	border-radius: var(--tsa-radius-md);
+	background: rgba(138, 214, 209, 0.18);
+}
+
+.tsa-cu-hub__empty {
+	margin: 0;
+	padding: var(--tsa-space-6);
+	border: 1px solid rgba(255, 140, 82, 0.38);
+	border-radius: var(--tsa-radius-lg);
+	background: rgba(255, 240, 197, 0.56);
+}
+
+.tsa-cu-archive__grid {
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+	gap: clamp(var(--tsa-space-4), 2.5vw, var(--tsa-space-6));
+}
+
+.tsa-cu-card {
+	min-width: 0;
+	padding: clamp(1.125rem, 1.5vw, 1.35rem);
+	border-top: 0;
+	border-color: rgba(31, 51, 65, 0.12);
+	border-radius: var(--tsa-radius-lg);
+	background:
+		radial-gradient(ellipse 12rem 8rem at 100% 0%, rgba(255, 140, 82, 0.14), transparent 80%),
+		radial-gradient(ellipse 11rem 8rem at 0% 100%, rgba(138, 214, 209, 0.2), transparent 82%),
+		var(--tsa-color-white);
+	box-shadow: 0 3px 12px rgba(31, 51, 65, 0.05);
+	transition:
+		box-shadow var(--tsa-transition-normal),
+		border-color var(--tsa-transition-normal),
+		transform var(--tsa-transition-normal);
+}
+
+.tsa-cu-card:hover {
+	border-color: rgba(53, 159, 160, 0.36);
+	box-shadow: 0 9px 22px rgba(31, 51, 65, 0.09);
+	transform: translateY(-3px);
+}
+
+.tsa-cu-card:focus-within {
+	border-color: var(--tsa-color-teal);
+	box-shadow: 0 0 0 3px rgba(53, 159, 160, 0.14);
+}
+
+.tsa-cu-card__meta {
+	margin-block-end: 0.675rem;
+}
+
+.tsa-cu-card__title {
+	margin-block-end: 0.675rem;
+	font-size: 1.125rem;
+}
+
+.tsa-cu-card__excerpt {
+	font-size: 0.8125rem;
+	line-height: var(--tsa-leading-relaxed);
+}
+
+.tsa-cu-card__read-more {
+	font-size: 0.8125rem;
+}
+
+.tsa-cu-archive__empty {
+	padding: var(--tsa-space-8);
+	border: 1px solid var(--tsa-color-border);
+	border-radius: var(--tsa-radius-lg);
+	background: rgba(138, 214, 209, 0.12);
+}
+
+.tsa-cu-detail__content {
+	max-width: 850px;
+	margin-inline: auto;
+	padding: clamp(var(--tsa-space-5), 4vw, var(--tsa-space-8));
+	border: 1px solid var(--tsa-color-border);
+	border-radius: var(--tsa-radius-xl);
+	background: var(--tsa-color-white);
+	box-shadow: var(--tsa-shadow-sm);
+	font-size: var(--tsa-text-base);
+	line-height: var(--tsa-leading-relaxed);
+}
+
+.tsa-cu-detail__content p {
+	max-width: 72ch;
+}
+
+.tsa-cu-source-section,
+.tsa-cu-contact,
+.tsa-cu-references {
+	padding: var(--tsa-space-6);
+	border: 1px solid var(--tsa-color-border);
+	border-radius: var(--tsa-radius-lg);
+	background: rgba(138, 214, 209, 0.1);
+}
+
+.tsa-cu-share {
+	margin-block-start: var(--tsa-space-8);
+	padding-block-start: var(--tsa-space-5);
+}
+
+@media (max-width: 767px) {
+	.tsa-cu-hub__category-nav {
+		padding: var(--tsa-space-3);
+		border-radius: var(--tsa-radius-lg);
+	}
+
+	.tsa-cu-hub__category-link {
+		flex: 1 1 auto;
+		justify-content: center;
+		text-align: center;
+	}
+
+	.tsa-cu-hub__section-header {
+		align-items: flex-start;
+	}
+
+	.tsa-cu-archive__grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.tsa-cu-detail__content {
+		padding: var(--tsa-space-5);
+		border-radius: var(--tsa-radius-lg);
+	}
+
+	.tsa-cu-source-section,
+	.tsa-cu-contact,
+	.tsa-cu-references {
+		padding: var(--tsa-space-4);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tsa-cu-card {
+		transition: none;
+	}
+
+	.tsa-cu-card:hover {
+		transform: none;
+	}
+}

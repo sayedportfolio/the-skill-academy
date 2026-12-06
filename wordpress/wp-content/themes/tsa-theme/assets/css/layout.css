@@ -1,0 +1,1128 @@
+/**
+ * TSA Theme — Global layout components.
+ *
+ * @package TSA_Theme
+ */
+
+.tsa-site-header {
+	position: sticky;
+	top: 0;
+	z-index: var(--tsa-z-nav);
+	background: rgba(237, 242, 242, 0.9);
+	border-bottom: 1px solid rgba(31, 51, 65, 0.12);
+	-webkit-backdrop-filter: blur(12px);
+	backdrop-filter: blur(12px);
+	scroll-margin-top: var(--tsa-space-20);
+}
+
+.tsa-site-header__inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--tsa-space-4);
+	min-height: 4.5rem;
+}
+
+.tsa-site-header__logo a {
+	display: inline-flex;
+	align-items: center;
+	color: var(--tsa-color-gray-800);
+	font-weight: var(--tsa-font-weight-bold);
+	text-decoration: none;
+}
+
+.tsa-site-header__logo {
+	max-width: var(--tsa-logo-max-width);
+}
+
+.tsa-site-header__logo .custom-logo-link,
+.tsa-site-footer__brand .custom-logo-link {
+	display: block;
+	width: 100%;
+	max-width: var(--tsa-logo-max-width);
+}
+
+.tsa-site-header__logo .custom-logo,
+.tsa-site-footer__brand .custom-logo {
+	display: block;
+	width: 100%;
+	max-width: var(--tsa-logo-max-width);
+	height: auto;
+}
+
+.tsa-site-header__logo .tsa-site-name,
+.tsa-site-footer__brand .tsa-site-name {
+	display: inline-block;
+	max-width: var(--tsa-logo-max-width);
+}
+
+.tsa-nav--primary {
+	display: none;
+}
+
+.tsa-nav__list,
+.tsa-mobile-drawer__list {
+	list-style: none;
+}
+
+.tsa-nav__list a,
+.tsa-mobile-drawer__list a {
+	display: flex;
+	align-items: center;
+	gap: var(--tsa-space-2);
+	min-height: 44px;
+	padding: var(--tsa-space-2) var(--tsa-space-3);
+	color: var(--tsa-color-gray-800);
+	font-weight: var(--tsa-font-weight-medium);
+	text-decoration: none;
+}
+
+.tsa-nav__icon {
+	width: 18px;
+	height: 18px;
+	flex: 0 0 18px;
+	color: var(--tsa-color-teal-ink);
+}
+
+.tsa-nav__list a:hover,
+.tsa-nav__list .current-menu-item > a,
+.tsa-nav__list .current-menu-ancestor > a {
+	color: var(--tsa-color-gray-800);
+	text-decoration: underline;
+	text-decoration-color: var(--tsa-color-teal);
+	text-decoration-thickness: 2px;
+	text-underline-offset: 0.3em;
+}
+
+.tsa-nav__list .menu-item-has-children {
+	position: relative;
+}
+
+.tsa-nav__list .sub-menu {
+	display: none;
+	list-style: none;
+	background: var(--tsa-color-white);
+	border: 1px solid var(--tsa-color-gray-200);
+	border-radius: var(--tsa-radius-md);
+	box-shadow: var(--tsa-shadow-md);
+}
+
+.tsa-nav__list .menu-item-has-children:hover > .sub-menu,
+.tsa-nav__list .menu-item-has-children:focus-within > .sub-menu,
+.tsa-nav__list .menu-item-has-children.is-open > .sub-menu {
+	display: block;
+}
+
+.tsa-site-header .tsa-site-header__cta {
+	display: none;
+}
+
+.tsa-nav-toggle {
+	display: inline-flex;
+	flex: 0 0 44px;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+	width: 44px;
+	height: 44px;
+	border: 1px solid var(--tsa-color-gray-400);
+	border-radius: var(--tsa-radius-md);
+	background: var(--tsa-color-white);
+	cursor: pointer;
+}
+
+.tsa-nav-toggle__bar {
+	display: block;
+	width: 22px;
+	height: 2px;
+	border-radius: var(--tsa-radius-full);
+	background: var(--tsa-color-black);
+}
+
+.tsa-mobile-drawer {
+	position: fixed;
+	inset-block: 0;
+	inset-inline-end: 0;
+	right: 0;
+	left: auto;
+	z-index: var(--tsa-z-drawer);
+	width: min(85vw, 320px);
+	overflow-y: auto;
+	background: var(--tsa-color-white);
+	box-shadow: var(--tsa-shadow-lg);
+	transform: translateX(100%);
+	transition: transform var(--tsa-transition-slow);
+}
+
+.tsa-mobile-drawer[hidden],
+.tsa-mobile-drawer__overlay[hidden] {
+	display: none;
+}
+
+.tsa-mobile-drawer.is-open {
+	transform: translateX(0);
+}
+
+.tsa-mobile-drawer__inner {
+	display: flex;
+	min-height: 100%;
+	flex-direction: column;
+	padding: var(--tsa-space-6);
+}
+
+.tsa-mobile-drawer__close {
+	align-self: flex-end;
+	min-width: 44px;
+	min-height: 44px;
+	border: 1px solid var(--tsa-color-gray-400);
+	border-radius: var(--tsa-radius-md);
+	background: var(--tsa-color-white);
+	color: var(--tsa-color-gray-800);
+	font-size: var(--tsa-text-2xl);
+	cursor: pointer;
+}
+
+.tsa-mobile-drawer__list a {
+	border-bottom: 1px solid var(--tsa-color-gray-200);
+}
+
+.tsa-mobile-drawer__list .sub-menu {
+	padding-inline-start: var(--tsa-space-4);
+	list-style: none;
+}
+
+.tsa-mobile-drawer__cta {
+	margin-block-start: auto;
+}
+
+.tsa-mobile-drawer__overlay {
+	position: fixed;
+	inset: 0;
+	z-index: var(--tsa-z-overlay);
+	background: var(--tsa-color-black);
+	opacity: 0.5;
+}
+
+body.tsa-drawer-open {
+	overflow: hidden;
+}
+
+.tsa-site-footer {
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+	padding-block: clamp(3rem, 5.5vw, 4.5rem) var(--tsa-space-6);
+	background: #071c33;
+	color: var(--tsa-color-white);
+	line-height: 1.45;
+}
+
+.tsa-site-footer::before {
+	position: absolute;
+	z-index: 0;
+	inset: 0 0 auto;
+	height: 4px;
+	background: linear-gradient(90deg, var(--tsa-color-aqua), var(--tsa-color-teal) 58%, var(--tsa-color-coral));
+	content: "";
+}
+
+.tsa-site-footer::after {
+	position: absolute;
+	z-index: 0;
+	top: -11rem;
+	right: -9rem;
+	width: 25rem;
+	aspect-ratio: 1;
+	border: 1px solid rgba(138, 214, 209, 0.2);
+	border-radius: 50%;
+	box-shadow: 0 0 0 2rem rgba(138, 214, 209, 0.04), 0 0 0 4rem rgba(138, 214, 209, 0.025);
+	content: "";
+	pointer-events: none;
+}
+
+.tsa-site-footer__inner {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: clamp(var(--tsa-space-6), 3vw, var(--tsa-space-12));
+}
+
+.tsa-site-footer__brand a,
+.tsa-site-footer a {
+	color: var(--tsa-color-white);
+}
+
+.tsa-site-footer__brand .tsa-site-name {
+	color: var(--tsa-color-white);
+	font-size: var(--tsa-text-xl);
+}
+
+.tsa-site-footer__brand .tsa-site-name:hover {
+	color: var(--tsa-color-aqua);
+}
+
+.tsa-site-footer__tagline {
+	max-width: 34ch;
+	margin-block-start: var(--tsa-space-3);
+	color: rgba(255, 255, 255, 0.82);
+	font-size: 0.9375rem;
+	line-height: 1.45;
+}
+
+.tsa-site-footer__nav-heading {
+	margin-block-end: var(--tsa-space-3);
+	color: var(--tsa-color-white);
+	font-size: var(--tsa-text-base);
+	font-weight: var(--tsa-font-weight-bold);
+	line-height: var(--tsa-leading-tight);
+}
+
+.tsa-site-footer__nav-heading::after {
+	display: block;
+	width: 1.5rem;
+	height: 2px;
+	margin-block-start: var(--tsa-space-2);
+	background: var(--tsa-color-coral);
+	content: "";
+}
+
+.tsa-site-footer__nav-list {
+	display: grid;
+	gap: 0;
+	list-style: none;
+}
+
+.tsa-site-footer__nav-list a {
+	display: inline-flex;
+	min-height: 44px;
+	align-items: center;
+	text-decoration-color: rgba(255, 255, 255, 0.45);
+	text-underline-offset: 0.2em;
+	transition: color var(--tsa-transition-fast);
+}
+
+.tsa-site-footer a:hover {
+	color: var(--tsa-color-aqua);
+}
+
+.tsa-site-footer__contact a,
+.tsa-site-footer__legal-group a {
+	display: inline-flex;
+	min-height: 44px;
+	align-items: center;
+	text-underline-offset: 0.2em;
+	transition: color var(--tsa-transition-fast);
+}
+
+.tsa-site-footer__contact-details {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0;
+}
+
+.tsa-site-footer__contact-details a {
+	display: inline-flex;
+	min-height: 44px;
+	align-items: center;
+	text-underline-offset: 0.2em;
+	transition: color var(--tsa-transition-fast);
+}
+
+.tsa-site-footer__contact-item {
+	display: flex;
+	align-items: flex-start;
+	gap: var(--tsa-space-2);
+	line-height: 1.45;
+}
+
+.tsa-site-footer__contact-details a.tsa-site-footer__contact-item {
+	align-items: center;
+}
+
+.tsa-site-footer__contact-icon {
+	width: 18px;
+	height: 18px;
+	flex: 0 0 18px;
+	color: var(--tsa-color-aqua);
+}
+
+.tsa-site-footer__address {
+	color: rgba(255, 255, 255, 0.82);
+	font-size: 0.9375rem;
+	font-style: normal;
+	line-height: 1.45;
+}
+
+.tsa-site-footer__social-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--tsa-space-3);
+	margin-block-start: var(--tsa-space-3);
+	list-style: none;
+}
+
+.tsa-site-footer__social-links a {
+	display: inline-flex;
+	width: 44px;
+	height: 44px;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid rgba(255, 255, 255, 0.55);
+	border-radius: var(--tsa-radius-full);
+	color: var(--tsa-color-white);
+	text-decoration: none;
+	transition: color var(--tsa-transition-fast), background-color var(--tsa-transition-fast), border-color var(--tsa-transition-fast);
+}
+
+.tsa-site-footer__social-links a:hover {
+	border-color: var(--tsa-color-aqua);
+	background: var(--tsa-color-aqua);
+	color: var(--tsa-color-teal-ink);
+}
+
+.tsa-site-footer__social-links svg {
+	display: block;
+	width: 20px;
+	height: 20px;
+}
+
+.tsa-site-footer a:focus-visible {
+	border-radius: var(--tsa-radius-sm);
+	outline: 2px solid var(--tsa-color-aqua);
+	outline-offset: 3px;
+}
+
+.tsa-site-footer__bottom {
+	position: relative;
+	z-index: 1;
+	margin-block-start: var(--tsa-space-8);
+	padding-block-start: var(--tsa-space-4);
+	border-top: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.tsa-site-footer__bottom-inner {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+	align-items: center;
+	gap: var(--tsa-space-3) var(--tsa-space-6);
+}
+
+.tsa-site-footer__copyright {
+	grid-column: 2;
+	margin: 0;
+	color: rgba(255, 255, 255, 0.78);
+	font-size: var(--tsa-text-sm);
+	text-align: center;
+}
+
+.tsa-site-footer__privacy {
+	grid-column: 3;
+	justify-self: end;
+	display: inline-flex;
+	min-height: 44px;
+	align-items: center;
+	color: var(--tsa-color-white);
+	font-size: var(--tsa-text-sm);
+	text-underline-offset: 0.2em;
+}
+
+@media (max-width: 575px) {
+	.tsa-site-footer__bottom-inner {
+		grid-template-columns: minmax(0, 1fr);
+		justify-items: center;
+	}
+
+	.tsa-site-footer__copyright,
+	.tsa-site-footer__privacy {
+		grid-column: 1;
+		justify-self: center;
+	}
+}
+
+@media (min-width: 992px) {
+	.tsa-nav--primary {
+		display: flex;
+		flex: 1;
+		justify-content: flex-start;
+		margin-inline-start: clamp(1.5rem, 4vw, 4rem);
+	}
+
+	.tsa-site-header__inner {
+		gap: var(--tsa-space-4);
+	}
+
+	.tsa-nav__list {
+		display: flex;
+		align-items: center;
+		gap: var(--tsa-space-1);
+	}
+
+	.tsa-nav__list a {
+		padding-inline: var(--tsa-space-1);
+	}
+
+	.tsa-nav__icon {
+		width: 16px;
+		height: 16px;
+		flex-basis: 16px;
+	}
+
+	.tsa-nav__list .sub-menu {
+		position: absolute;
+		top: 100%;
+		inset-inline-start: 0;
+		z-index: var(--tsa-z-nav);
+		min-width: 16rem;
+		padding: var(--tsa-space-2);
+	}
+
+	.tsa-nav__list .sub-menu a {
+		white-space: nowrap;
+	}
+
+	.tsa-site-header .tsa-site-header__cta {
+		display: inline-flex;
+	}
+
+	.tsa-nav-toggle {
+		display: none;
+	}
+}
+
+@media (min-width: 768px) {
+	.tsa-site-footer__inner {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1024px) {
+	.tsa-site-footer__inner {
+		grid-template-columns: minmax(0, 1.2fr) repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tsa-mobile-drawer,
+	.tsa-mobile-drawer__overlay {
+		transition-duration: 0.01ms;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	body.tsa-motion-ready [data-tsa-reveal] {
+		opacity: 0;
+		transform: translate3d(0, 20px, 0);
+		transition: opacity 420ms ease-out, transform 420ms cubic-bezier(0.2, 0, 0, 1);
+		transition-delay: var(--tsa-reveal-delay, 0ms);
+	}
+
+	body.tsa-motion-ready [data-tsa-reveal].is-visible,
+	body.tsa-motion-ready [data-tsa-reveal]:focus-within {
+		opacity: 1;
+		transform: translate3d(0, 0, 0);
+	}
+
+	body.tsa-motion-ready [data-tsa-reveal]:focus-within {
+		transition: none;
+	}
+}
+
+body:not(.home) .tsa-main {
+	padding-block: clamp(2rem, 5vw, 3.5rem) clamp(3.5rem, 7vw, 5.5rem);
+}
+
+.tsa-main .tsa-breadcrumbs {
+	margin-block: 0 var(--tsa-space-6);
+}
+
+.tsa-main .tsa-breadcrumbs__list {
+	align-items: center;
+	gap: var(--tsa-space-2);
+}
+
+.tsa-main .tsa-page-header,
+.tsa-main .tsa-archive-header {
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+	margin-block-end: clamp(2rem, 4vw, 3.5rem);
+	padding: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 6vw, 4rem);
+	border: 1px solid rgba(53, 159, 160, 0.14);
+	border-radius: var(--tsa-radius-xl);
+	background:
+		radial-gradient(circle at 92% 16%, rgba(255, 140, 82, 0.16), transparent 12rem),
+		linear-gradient(135deg, rgba(138, 214, 209, 0.24), rgba(255, 240, 197, 0.48));
+	text-align: center;
+}
+
+.tsa-main .tsa-page-header > *,
+.tsa-main .tsa-archive-header > * {
+	position: relative;
+	z-index: 1;
+}
+
+.tsa-main .tsa-page-title,
+.tsa-main .tsa-archive-title {
+	max-width: 24ch;
+	margin-inline: auto;
+	font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+	line-height: var(--tsa-leading-tight);
+}
+
+.tsa-main .tsa-page-subtitle,
+.tsa-main .tsa-archive-description {
+	max-width: 62ch;
+	margin: var(--tsa-space-3) auto 0;
+	font-size: var(--tsa-text-body-lg);
+	line-height: var(--tsa-leading-relaxed);
+}
+
+.tsa-page-content {
+	margin-inline: auto;
+	font-size: var(--tsa-text-base);
+	line-height: var(--tsa-leading-relaxed);
+}
+
+.tsa-page-content > * + * {
+	margin-block-start: var(--tsa-space-5);
+}
+
+.tsa-page-content h2,
+.tsa-page-content h3,
+.tsa-page-content h4 {
+	margin-block-start: var(--tsa-space-8);
+	color: var(--tsa-color-gray-800);
+}
+
+.tsa-page-content ul,
+.tsa-page-content ol {
+	padding-inline-start: 1.5em;
+}
+
+.tsa-page-content li + li {
+	margin-block-start: var(--tsa-space-2);
+}
+
+.tsa-page-content img {
+	height: auto;
+	border-radius: var(--tsa-radius-lg);
+}
+
+.tsa-page-cta,
+.tsa-archive-cta {
+	margin-block-start: clamp(2.5rem, 5vw, 4rem);
+	padding: clamp(1.5rem, 4vw, 2.5rem);
+	border: 1px solid rgba(53, 159, 160, 0.14);
+	border-radius: var(--tsa-radius-xl);
+	background: linear-gradient(135deg, rgba(138, 214, 209, 0.2), rgba(255, 240, 197, 0.42));
+}
+
+.tsa-course-detail > .tsa-container {
+	max-width: 1080px;
+}
+
+.tsa-course-detail__header,
+.tsa-job-detail__header,
+.tsa-opportunity-detail__header,
+.tsa-news-detail__header,
+.tsa-article-detail__header,
+.tsa-announcement-detail__header {
+	padding: clamp(1.25rem, 3vw, 2rem) clamp(1.5rem, 4vw, 2.75rem);
+	border: 1px solid rgba(53, 159, 160, 0.14);
+	border-radius: var(--tsa-radius-xl);
+	background:
+		radial-gradient(circle at 94% 10%, rgba(255, 140, 82, 0.14), transparent 11rem),
+		linear-gradient(135deg, rgba(138, 214, 209, 0.2), rgba(255, 240, 197, 0.4));
+}
+
+.tsa-course-detail__title,
+.tsa-job-detail__title,
+.tsa-opportunity-detail__title,
+.tsa-news-detail__title,
+.tsa-article-detail__title,
+.tsa-announcement-detail__title {
+	max-width: 30ch;
+	font-size: clamp(1.5rem, 2.5vw, 1.875rem);
+	line-height: var(--tsa-leading-tight);
+	text-wrap: balance;
+}
+
+.tsa-course-detail__meta,
+.tsa-job-detail__meta,
+.tsa-opportunity-detail__meta,
+.tsa-news-detail__meta,
+.tsa-article-detail__meta,
+.tsa-announcement-detail__meta {
+	gap: var(--tsa-space-3);
+}
+
+.tsa-course-meta,
+.tsa-job-meta,
+.tsa-opportunity-meta,
+.tsa-news-meta,
+.tsa-article-meta,
+.tsa-announcement-meta {
+	padding: var(--tsa-space-2) var(--tsa-space-3);
+	border: 1px solid rgba(53, 159, 160, 0.14);
+	border-radius: var(--tsa-radius-md);
+	background: rgba(255, 255, 255, 0.78);
+}
+
+.tsa-course-detail__content,
+.tsa-job-detail__content,
+.tsa-opportunity-detail__content,
+.tsa-news-detail__content,
+.tsa-article-detail__content,
+.tsa-announcement-detail__content {
+	max-width: 850px;
+	margin-inline: auto;
+	font-size: var(--tsa-text-base);
+	line-height: var(--tsa-leading-relaxed);
+}
+
+.tsa-course-detail__content p,
+.tsa-job-detail__content p,
+.tsa-opportunity-detail__content p,
+.tsa-news-detail__content p,
+.tsa-article-detail__content p,
+.tsa-announcement-detail__content p {
+	max-width: 72ch;
+}
+
+.tsa-course-detail__sections,
+.tsa-course-detail__modules {
+	padding: clamp(1.25rem, 3vw, 2rem);
+	border: 1px solid var(--tsa-color-gray-200);
+	border-radius: var(--tsa-radius-xl);
+	background: var(--tsa-color-white);
+	box-shadow: var(--tsa-shadow-sm);
+}
+
+.tsa-course-detail__section {
+	padding-block: var(--tsa-space-4);
+	border-bottom: 1px solid var(--tsa-color-gray-200);
+}
+
+.tsa-course-detail__section:last-child {
+	margin-bottom: 0;
+	border-bottom: 0;
+}
+
+.tsa-course-detail__footer,
+.tsa-job-detail__footer,
+.tsa-opportunity-detail__footer,
+.tsa-news-detail__footer,
+.tsa-article-detail__footer,
+.tsa-announcement-detail__footer {
+	max-width: 850px;
+	margin-inline: auto;
+}
+
+.tsa-course-cta,
+.tsa-job-cta,
+.tsa-opportunity-cta {
+	border: 1px solid rgba(53, 159, 160, 0.14);
+	background: linear-gradient(135deg, rgba(138, 214, 209, 0.2), rgba(255, 240, 197, 0.5));
+}
+
+.tsa-contact-page {
+	max-width: 1080px;
+}
+
+.tsa-contact-info {
+	margin-block-end: var(--tsa-space-10);
+}
+
+.tsa-contact-info > .tsa-section-title,
+.tsa-contact-form-section > .tsa-section-title,
+.tsa-contact-map > .tsa-section-title {
+	margin-block-end: var(--tsa-space-6);
+}
+
+.tsa-contact-item {
+	height: 100%;
+	border: 1px solid rgba(53, 159, 160, 0.14);
+	background: linear-gradient(145deg, rgba(138, 214, 209, 0.2), rgba(255, 240, 197, 0.38));
+	box-shadow: var(--tsa-shadow-sm);
+}
+
+.tsa-contact-form-section {
+	max-width: 820px;
+	margin: 0 auto var(--tsa-space-10);
+	padding: clamp(1.25rem, 4vw, 2.5rem);
+	border: 1px solid rgba(53, 159, 160, 0.16);
+	border-radius: var(--tsa-radius-xl);
+	background:
+		radial-gradient(ellipse 18rem 13rem at 100% 0%, rgba(255, 140, 82, 0.1), transparent 80%),
+		radial-gradient(ellipse 20rem 14rem at 0% 100%, rgba(138, 214, 209, 0.15), transparent 82%),
+		var(--tsa-color-white);
+	box-shadow: 0 12px 32px rgba(31, 51, 65, 0.07);
+}
+
+.tsa-contact-form-section > .tsa-section-title {
+	text-align: center;
+}
+
+.tsa-contact-form-section > .tsa-section-title::after {
+	margin-inline: auto;
+}
+
+.tsa-contact-form {
+	width: 100%;
+	max-width: 680px;
+	margin-inline: auto;
+}
+
+.tsa-contact-form [data-tsa-enquiry-form] {
+	padding-inline: 0;
+}
+
+.tsa-contact-form [data-tsa-enquiry-form] > form,
+.tsa-contact-form .tsa-enquiry-form__inner {
+	width: 100%;
+}
+
+.tsa-contact-form .tsa-enquiry-form__inner {
+	max-width: 640px;
+	margin-inline: auto;
+}
+
+.tsa-contact-map {
+	max-width: 1080px;
+	margin: var(--tsa-space-10) auto 0;
+}
+
+.tsa-contact-map__embed {
+	border-radius: var(--tsa-radius-xl);
+	box-shadow: var(--tsa-shadow-sm);
+}
+
+.tsa-contact-map__embed iframe {
+	display: block;
+}
+
+.tsa-no-results,
+.tsa-404 {
+	padding: clamp(2rem, 6vw, 4rem);
+	border: 1px solid rgba(53, 159, 160, 0.14);
+	border-radius: var(--tsa-radius-xl);
+	background: linear-gradient(135deg, rgba(138, 214, 209, 0.2), rgba(255, 240, 197, 0.45));
+	text-align: center;
+}
+
+.tsa-404 {
+	max-width: 850px;
+	margin-inline: auto;
+}
+
+.tsa-404__title {
+	margin-block-end: var(--tsa-space-3);
+	font-size: clamp(2rem, 4vw, 2.75rem);
+	line-height: var(--tsa-leading-tight);
+}
+
+.tsa-404__message {
+	margin-block-end: var(--tsa-space-6);
+	color: var(--tsa-color-gray-600);
+	font-size: var(--tsa-text-body-lg);
+}
+
+.tsa-loop {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+	gap: var(--tsa-space-6);
+}
+
+@supports selector(.tsa-contact-page:has(.tsa-contact-item)) {
+	.tsa-contact-info:not(:has(.tsa-contact-item)) {
+		display: none;
+	}
+
+	.tsa-contact-page:has(.tsa-contact-item) {
+		display: grid;
+		grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+		align-items: start;
+		gap: var(--tsa-space-8);
+	}
+
+	.tsa-contact-page:has(.tsa-contact-item) .tsa-contact-info,
+	.tsa-contact-page:has(.tsa-contact-item) .tsa-contact-form-section {
+		margin: 0;
+	}
+
+	.tsa-contact-page:has(.tsa-contact-item) .tsa-contact-map {
+		grid-column: 1 / -1;
+	}
+}
+
+@media (max-width: 767px) {
+	body:not(.home) .tsa-main {
+		padding-block: var(--tsa-space-6) var(--tsa-space-12);
+	}
+
+	.tsa-main .tsa-page-header,
+	.tsa-main .tsa-archive-header {
+		padding: var(--tsa-space-5) var(--tsa-space-4);
+		border-radius: var(--tsa-radius-lg);
+	}
+
+	.tsa-course-detail > .tsa-container {
+		padding-inline: var(--tsa-space-4);
+	}
+
+	.tsa-course-detail__header,
+	.tsa-job-detail__header,
+	.tsa-opportunity-detail__header,
+	.tsa-news-detail__header,
+	.tsa-article-detail__header,
+	.tsa-announcement-detail__header {
+		padding: var(--tsa-space-4) var(--tsa-space-5);
+		border-radius: var(--tsa-radius-lg);
+	}
+
+	.tsa-course-detail__sections,
+	.tsa-course-detail__modules,
+	.tsa-contact-form-section {
+		padding: var(--tsa-space-5);
+		border-radius: var(--tsa-radius-lg);
+	}
+
+	.tsa-contact-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.tsa-contact-map__embed iframe {
+		height: 300px;
+	}
+
+	.tsa-404 {
+		padding: var(--tsa-space-8) var(--tsa-space-5);
+	}
+
+	.tsa-loop {
+		gap: var(--tsa-space-4);
+	}
+
+	@supports selector(.tsa-contact-page:has(.tsa-contact-item)) {
+		.tsa-contact-page:has(.tsa-contact-item) {
+			grid-template-columns: minmax(0, 1fr);
+		}
+
+		.tsa-contact-page:has(.tsa-contact-item) .tsa-contact-map {
+			grid-column: auto;
+		}
+	}
+}
+
+.tsa-course-card__content,
+.tsa-career-card,
+.tsa-card {
+	padding: 1.125rem;
+}
+
+.tsa-course-card__title,
+.tsa-career-card__title,
+.tsa-card__title {
+	margin-block-end: 0.45rem;
+	font-size: 1.125rem;
+}
+
+.tsa-course-card__excerpt,
+.tsa-career-card__excerpt,
+.tsa-card__excerpt {
+	margin-block-end: 0.675rem;
+	font-size: 0.8125rem;
+}
+
+.tsa-course-card,
+.tsa-career-card,
+.tsa-cu-card,
+.tsa-main .tsa-card,
+.tsa-contact-item {
+	width: calc(100% - 1rem);
+	justify-self: center;
+}
+
+.tsa-course-card__meta,
+.tsa-career-card__meta {
+	gap: 0.45rem;
+	margin-block-end: 0.675rem;
+}
+
+.tsa-course-card .tsa-course-card__link {
+	font-size: 0.875rem;
+}
+
+.tsa-career-card a.tsa-link--arrow {
+	font-size: 0.8125rem;
+}
+
+.tsa-course-card,
+.tsa-career-card,
+.tsa-main .tsa-card {
+	border-top: 0;
+	border-color: rgba(31, 51, 65, 0.12);
+	border-radius: var(--tsa-radius-lg);
+	box-shadow: 0 3px 12px rgba(31, 51, 65, 0.05);
+	transition:
+		border-color var(--tsa-transition-base),
+		box-shadow var(--tsa-transition-base),
+		transform var(--tsa-transition-base);
+}
+
+.tsa-course-card {
+	background:
+		radial-gradient(ellipse 11rem 7rem at 100% 0%, rgba(138, 214, 209, 0.22), transparent 80%),
+		radial-gradient(ellipse 9rem 6rem at 0% 100%, rgba(255, 140, 82, 0.11), transparent 82%),
+		var(--tsa-color-white);
+}
+
+.tsa-career-card {
+	background:
+		radial-gradient(ellipse 12rem 8rem at 100% 0%, rgba(255, 140, 82, 0.14), transparent 80%),
+		radial-gradient(ellipse 11rem 8rem at 0% 100%, rgba(138, 214, 209, 0.2), transparent 82%),
+		var(--tsa-color-white);
+}
+
+.tsa-main .tsa-card {
+	background:
+		radial-gradient(ellipse 11rem 7rem at 100% 0%, rgba(255, 240, 197, 0.38), transparent 80%),
+		radial-gradient(ellipse 9rem 6rem at 0% 100%, rgba(138, 214, 209, 0.2), transparent 82%),
+		var(--tsa-color-white);
+}
+
+.tsa-course-card:hover,
+.tsa-career-card:hover,
+.tsa-main .tsa-card:hover {
+	border-color: rgba(53, 159, 160, 0.32);
+	box-shadow: 0 9px 22px rgba(31, 51, 65, 0.09);
+}
+
+.tsa-course-card:focus-within,
+.tsa-career-card:focus-within,
+.tsa-main .tsa-card:focus-within {
+	border-color: var(--tsa-color-teal);
+	box-shadow: 0 0 0 3px rgba(53, 159, 160, 0.14);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tsa-course-card,
+	.tsa-career-card,
+	.tsa-main .tsa-card {
+		transition: none;
+	}
+}
+
+.tsa-main .navigation.pagination,
+.tsa-main .tsa-pagination {
+	margin-block: var(--tsa-space-10) var(--tsa-space-4);
+}
+
+.tsa-main .navigation.pagination .nav-links,
+.tsa-main .tsa-pagination .page-numbers {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: var(--tsa-space-2);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.tsa-main .tsa-pagination .page-numbers li {
+	margin: 0;
+}
+
+.tsa-main .navigation.pagination .nav-links .page-numbers,
+.tsa-main .tsa-pagination .page-numbers a,
+.tsa-main .tsa-pagination .page-numbers span {
+	box-sizing: border-box;
+	display: inline-flex;
+	min-width: 44px;
+	min-height: 44px;
+	align-items: center;
+	justify-content: center;
+	padding: 0 var(--tsa-space-3);
+	border: 1px solid rgba(53, 159, 160, 0.24);
+	border-radius: var(--tsa-radius-md);
+	color: var(--tsa-color-teal-ink);
+	background: var(--tsa-color-white);
+	font-size: var(--tsa-text-sm);
+	font-weight: var(--tsa-font-weight-semibold);
+	line-height: 1;
+	text-decoration: none;
+	transition:
+		color var(--tsa-transition-fast),
+		background-color var(--tsa-transition-fast),
+		border-color var(--tsa-transition-fast),
+		box-shadow var(--tsa-transition-fast),
+		transform var(--tsa-transition-fast);
+}
+
+.tsa-main .navigation.pagination .nav-links a.page-numbers:hover,
+.tsa-main .tsa-pagination .page-numbers a:hover {
+	transform: translateY(-2px);
+	border-color: var(--tsa-color-teal-ink);
+	color: var(--tsa-color-white);
+	background: var(--tsa-color-teal-ink);
+	box-shadow: 0 5px 12px rgba(29, 92, 95, 0.18);
+}
+
+.tsa-main .navigation.pagination .nav-links a.page-numbers:focus-visible,
+.tsa-main .tsa-pagination .page-numbers a:focus-visible {
+	outline: 3px solid var(--tsa-color-coral);
+	outline-offset: 3px;
+}
+
+.tsa-main .navigation.pagination .page-numbers.current,
+.tsa-main .tsa-pagination .page-numbers .current {
+	border-color: var(--tsa-color-teal-ink);
+	color: var(--tsa-color-white);
+	background: var(--tsa-color-teal-ink);
+	box-shadow: 0 4px 10px rgba(29, 92, 95, 0.16);
+	cursor: default;
+}
+
+.tsa-main .navigation.pagination .page-numbers.prev,
+.tsa-main .navigation.pagination .page-numbers.next,
+.tsa-main .tsa-pagination .page-numbers .prev,
+.tsa-main .tsa-pagination .page-numbers .next {
+	border-radius: 999px;
+	background: rgba(138, 214, 209, 0.18);
+}
+
+.tsa-main .navigation.pagination .page-numbers.dots,
+.tsa-main .tsa-pagination .page-numbers .dots {
+	min-width: 28px;
+	padding-inline: var(--tsa-space-1);
+	border-color: transparent;
+	background: transparent;
+	box-shadow: none;
+	cursor: default;
+}
+
+.tsa-main .navigation.pagination .page-numbers.prev:not(a),
+.tsa-main .navigation.pagination .page-numbers.next:not(a),
+.tsa-main .tsa-pagination .page-numbers .prev:not(a),
+.tsa-main .tsa-pagination .page-numbers .next:not(a) {
+	border-color: var(--tsa-color-gray-200);
+	color: var(--tsa-color-gray-600);
+	background: var(--tsa-color-gray-100);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tsa-main .navigation.pagination .nav-links .page-numbers,
+	.tsa-main .tsa-pagination .page-numbers a,
+	.tsa-main .tsa-pagination .page-numbers span {
+		transition: none;
+	}
+
+	.tsa-main .navigation.pagination .nav-links a.page-numbers:hover,
+	.tsa-main .tsa-pagination .page-numbers a:hover {
+		transform: none;
+	}
+}

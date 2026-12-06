@@ -1,0 +1,182 @@
+/**
+ * TSA Theme — Reusable components.
+ *
+ * @package TSA_Theme
+ */
+
+.tsa-btn {
+	display: inline-flex;
+	min-height: 44px;
+	align-items: center;
+	justify-content: center;
+	gap: var(--tsa-space-2);
+	padding: var(--tsa-space-2) var(--tsa-space-4);
+	border: 2px solid transparent;
+	border-radius: var(--tsa-radius-md);
+	font-family: var(--tsa-font-primary);
+	font-size: 0.9375rem;
+	font-weight: var(--tsa-font-weight-semibold);
+	line-height: var(--tsa-leading-normal);
+	text-align: center;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color var(--tsa-transition-fast), color var(--tsa-transition-fast), box-shadow var(--tsa-transition-fast), transform var(--tsa-transition-fast);
+}
+
+.tsa-btn--primary {
+	border-color: var(--tsa-color-teal-ink);
+	background: var(--tsa-color-teal-ink);
+	color: var(--tsa-color-white);
+}
+
+.tsa-btn--primary:hover,
+.tsa-btn--primary:active {
+	border-color: var(--tsa-color-aqua);
+	background: var(--tsa-color-aqua);
+	color: var(--tsa-color-black);
+}
+
+.tsa-btn--secondary {
+	border-color: var(--tsa-color-teal);
+	background: var(--tsa-color-white);
+	color: var(--tsa-color-gray-800);
+}
+
+.tsa-btn--secondary:hover,
+.tsa-btn--secondary:active {
+	background: var(--tsa-color-cream);
+	color: var(--tsa-color-gray-800);
+}
+
+.tsa-btn--accent {
+	border-color: var(--tsa-color-coral);
+	background: var(--tsa-color-coral);
+	color: var(--tsa-color-black);
+}
+
+.tsa-btn--accent:hover,
+.tsa-btn--accent:active {
+	background: var(--tsa-color-cream);
+	color: var(--tsa-color-gray-800);
+}
+
+.tsa-btn:not(:disabled):hover {
+	transform: translateY(-2px);
+}
+
+.tsa-btn:not(:disabled):active {
+	transform: translateY(1px);
+}
+
+.tsa-btn:focus-visible,
+.tsa-card a:focus-visible,
+.tsa-form-input:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 3px;
+}
+
+.tsa-btn:active {
+	transform: translateY(1px);
+}
+
+.tsa-btn[disabled],
+.tsa-btn:disabled {
+	opacity: 0.65;
+	cursor: not-allowed;
+}
+
+.tsa-card {
+	overflow: hidden;
+	border-radius: var(--tsa-radius-lg);
+	background: var(--tsa-color-white);
+	box-shadow: var(--tsa-shadow-sm);
+}
+
+.tsa-badge {
+	display: inline-flex;
+	align-items: center;
+	padding: var(--tsa-space-1) var(--tsa-space-3);
+	border-radius: var(--tsa-radius-full);
+	background: var(--tsa-color-aqua);
+	color: var(--tsa-color-gray-800);
+	font-size: var(--tsa-text-xs);
+	font-weight: var(--tsa-font-weight-semibold);
+	line-height: var(--tsa-leading-normal);
+}
+
+.tsa-badge--job,
+.tsa-badge--opportunity,
+.tsa-badge--news,
+.tsa-badge--article,
+.tsa-badge--announcement {
+	background: var(--tsa-color-cream);
+	color: var(--tsa-color-gray-800);
+}
+
+.tsa-badge--status-active,
+.tsa-badge--status-open {
+	background: var(--tsa-color-aqua);
+	color: var(--tsa-color-gray-800);
+}
+
+.tsa-badge--status-closed,
+.tsa-badge--status-expired {
+	background: var(--tsa-color-coral);
+	color: var(--tsa-color-black);
+}
+
+.tsa-form-group {
+	display: grid;
+	gap: var(--tsa-space-2);
+	margin-block-end: var(--tsa-space-5);
+}
+
+.tsa-form-group label {
+	color: var(--tsa-color-gray-800);
+	font-weight: var(--tsa-font-weight-semibold);
+}
+
+.tsa-form-group input,
+.tsa-form-group select,
+.tsa-form-group textarea,
+.tsa-form-input {
+	width: 100%;
+	min-height: 44px;
+	padding: var(--tsa-space-3);
+	border: 1px solid var(--tsa-color-gray-600);
+	border-radius: var(--tsa-radius-sm);
+	background: var(--tsa-color-white);
+	color: var(--tsa-color-gray-800);
+	font: inherit;
+}
+
+.tsa-form-group textarea {
+	min-height: 8rem;
+	resize: vertical;
+}
+
+.tsa-form-group input:focus-visible,
+.tsa-form-group select:focus-visible,
+.tsa-form-group textarea:focus-visible {
+	border-color: var(--tsa-color-teal-ink);
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+}
+
+@media (hover: hover) {
+	.tsa-btn:not([disabled]):not(:disabled):hover {
+		box-shadow: var(--tsa-shadow-sm);
+		transform: translateY(-2px);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tsa-btn {
+		transition-duration: 0.01ms;
+	}
+
+	.tsa-btn:hover,
+	.tsa-btn:active {
+		transform: none;
+	}
+}

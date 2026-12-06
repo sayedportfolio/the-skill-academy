@@ -1,0 +1,374 @@
+/**
+ * form.css — Enquiry Form Component Styles
+ *
+ * Companion stylesheet for template-parts/forms/enquiry-form.php.
+ * Loaded conditionally via tsa_enqueue_enquiry_assets() only on pages
+ * that render the form (tsa_course singular and the contact page).
+ *
+ * All colour values are referenced exclusively via CSS custom properties
+ * already defined in style.css. No hard-coded hex or RGB values are
+ * introduced here.
+ *
+ * Requirements addressed: 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 8.3, 8.7
+ *
+ * @package TSA_Theme
+ * @since   1.0.0
+ */
+
+/* =============================================================================
+   Section 1 — Form container
+   The outer section wrapper (data-tsa-enquiry-form) constrains width and
+   provides horizontal padding consistent with the site container.
+   ============================================================================= */
+
+[data-tsa-enquiry-form] {
+	width: 100%;
+	padding-inline: var(--tsa-container-padding);
+}
+
+.tsa-enquiry-form__inner {
+	max-width: 640px;
+}
+
+@media (min-width: 768px) {
+
+	[data-tsa-enquiry-form] {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+
+/* =============================================================================
+   Section 2 — Field groups
+   Each label + control pair sits inside a .tsa-form-group wrapper. Spacing
+   uses --tsa-space-4 (compact) below 768 px and --tsa-space-6 (comfortable)
+   at wider viewports.
+   ============================================================================= */
+
+.tsa-form-group {
+	display: flex;
+	flex-direction: column;
+	gap: var(--tsa-space-1);
+	margin-bottom: var(--tsa-space-4);
+	width: 100%;
+}
+
+@media (min-width: 768px) {
+
+	.tsa-form-group {
+		margin-bottom: var(--tsa-space-6);
+	}
+}
+
+/* =============================================================================
+   Section 3 — Labels
+   Required indicator uses the contrast-safe teal text token; the asterisk is wrapped in a
+   <span aria-hidden="true"> inside each label.
+   ============================================================================= */
+
+.tsa-form-group label {
+	font-size: var(--tsa-text-sm);
+	font-weight: var(--tsa-font-weight-medium);
+	color: var(--tsa-color-gray-800);
+	line-height: var(--tsa-leading-tight);
+}
+
+.tsa-form-required-indicator {
+	color: var(--tsa-color-teal-ink);
+	margin-inline-start: var(--tsa-space-1);
+}
+
+/* =============================================================================
+   Section 4 — Input, select, and textarea base styles
+   Width: 100%; border-radius: --tsa-radius-md (10 px);
+   Border: 1 px solid --tsa-color-control-border; background: --tsa-color-white.
+   ============================================================================= */
+
+.tsa-form-group input[type="text"],
+.tsa-form-group input[type="tel"],
+.tsa-form-group select,
+.tsa-form-group textarea {
+	width: 100%;
+	padding: var(--tsa-space-3) var(--tsa-space-4);
+	font-family: var(--tsa-font-primary);
+	font-size: var(--tsa-text-base);
+	font-weight: var(--tsa-font-weight-normal);
+	color: var(--tsa-color-gray-800);
+	background-color: var(--tsa-color-white);
+	border: 1px solid var(--tsa-color-control-border);
+	border-radius: var(--tsa-radius-md);
+	line-height: var(--tsa-leading-normal);
+	transition: border-color var(--tsa-transition-fast), outline-color var(--tsa-transition-fast);
+}
+
+.tsa-form-group select {
+	/* The native arrow is kept; a custom arrow would require a hard-coded
+	   SVG fill colour, which the token-only colour rule forbids. */
+	cursor: pointer;
+}
+
+.tsa-form-group textarea {
+	resize: vertical;
+	min-height: 120px;
+}
+
+/* =============================================================================
+   Section 5 — Interactive states
+   Focus: 2 px solid --tsa-color-teal-ink with 2 px offset (WCAG 2.2 AA).
+   Hover: border shifts to --tsa-color-gray-400.
+   Invalid (.is-invalid): --tsa-color-error border + 2 px weight (non-colour
+     indicator so the state is not conveyed by colour alone).
+   Disabled: reduced opacity + not-allowed cursor.
+   ============================================================================= */
+
+/* Focus */
+.tsa-form-group input[type="text"]:focus,
+.tsa-form-group input[type="tel"]:focus,
+.tsa-form-group select:focus,
+.tsa-form-group textarea:focus {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+	border-color: var(--tsa-color-teal-ink);
+}
+
+/* Hover (non-focused, non-invalid) */
+.tsa-form-group input[type="text"]:not(:focus):not(.is-invalid):not(:disabled):hover,
+.tsa-form-group input[type="tel"]:not(:focus):not(.is-invalid):not(:disabled):hover,
+.tsa-form-group select:not(:focus):not(.is-invalid):not(:disabled):hover,
+.tsa-form-group textarea:not(:focus):not(.is-invalid):not(:disabled):hover {
+	border-color: var(--tsa-color-gray-400);
+}
+
+/* Invalid — the stronger border and error text identify the state beyond colour alone. */
+.tsa-form-group input[type="text"].is-invalid,
+.tsa-form-group input[type="tel"].is-invalid,
+.tsa-form-group select.is-invalid,
+.tsa-form-group textarea.is-invalid {
+	border: 2px solid var(--tsa-color-error);
+	outline-color: var(--tsa-color-error);
+}
+
+.tsa-form-group input[type="text"].is-invalid:focus,
+.tsa-form-group input[type="tel"].is-invalid:focus,
+.tsa-form-group select.is-invalid:focus,
+.tsa-form-group textarea.is-invalid:focus {
+	outline: 2px solid var(--tsa-color-error);
+	outline-offset: 2px;
+}
+
+/* Disabled */
+.tsa-form-group input[type="text"]:disabled,
+.tsa-form-group input[type="tel"]:disabled,
+.tsa-form-group select:disabled,
+.tsa-form-group textarea:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+	background-color: var(--tsa-color-gray-100);
+}
+
+/* =============================================================================
+   Section 6 — Inline error messages
+   Added by JS; role="alert" set by JS. Initially hidden; JS reveals by
+   removing the .is-hidden class. Colour is --tsa-color-error; size --tsa-text-sm.
+   ============================================================================= */
+
+.tsa-form-error {
+	display: none;
+	font-size: var(--tsa-text-sm);
+	font-weight: var(--tsa-font-weight-normal);
+	color: var(--tsa-color-error);
+	line-height: var(--tsa-leading-tight);
+	margin-top: var(--tsa-space-1);
+}
+
+/* JS shows the error by removing display:none — it sets role="alert" on reveal */
+.tsa-form-error.is-visible {
+	display: block;
+}
+
+/* =============================================================================
+   Section 7 — Submit button loading state
+   The button inherits .tsa-btn .tsa-btn--primary globals. The .is-loading
+   class hides the label text via visibility:hidden (preserving button
+   dimensions) and absolutely positions the spinner within the button.
+
+   Spinner: a 20×20 circle whose active arc uses --tsa-color-teal; the
+   remaining arc uses a 20 % tint of teal via CSS custom-property composition.
+   The @keyframes animation rotates the pseudo-element 360°.
+   ============================================================================= */
+
+.tsa-enquiry-form__submit {
+	position: relative;
+	min-width: 160px;
+}
+
+.tsa-contact-form .tsa-enquiry-form__submit {
+	min-width: 180px;
+	min-height: 48px;
+}
+
+/* Label span inside the button */
+.tsa-enquiry-form__submit .tsa-btn__label {
+	display: inline-block;
+	transition: visibility 0s;
+}
+
+/* Loading: hide label, keep button size, show spinner */
+.tsa-enquiry-form__submit.is-loading .tsa-btn__label {
+	visibility: hidden;
+}
+
+.tsa-enquiry-form__submit.is-loading {
+	pointer-events: none;
+	cursor: wait;
+}
+
+/* Spinner element */
+.tsa-btn-spinner {
+	display: none;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 20px;
+	height: 20px;
+	margin-top: -10px;
+	margin-left: -10px;
+	border: 2px solid transparent;
+	border-top-color: var(--tsa-color-teal);
+	border-radius: var(--tsa-radius-full);
+	animation: tsa-spin 0.75s linear infinite;
+}
+
+/* Make the non-active arc visible using a semi-transparent teal ring */
+.tsa-btn-spinner::before {
+	content: "";
+	position: absolute;
+	inset: -2px;
+	border: 2px solid var(--tsa-color-aqua);
+	border-radius: var(--tsa-radius-full);
+	opacity: 0.25;
+}
+
+.tsa-enquiry-form__submit.is-loading .tsa-btn-spinner {
+	display: block;
+}
+
+@keyframes tsa-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* =============================================================================
+   Section 8 — Success and summary error regions
+   Both are hidden by default; JS reveals them by removing .is-hidden.
+   Success: --tsa-color-aqua background, --tsa-color-teal-ink text.
+   Summary error: --tsa-color-cream background, --tsa-color-error left border.
+   ============================================================================= */
+
+/* Shared base */
+.tsa-enquiry-success,
+.tsa-enquiry-error-summary {
+	display: none;
+	padding: var(--tsa-space-4);
+	border-radius: var(--tsa-radius-md);
+	font-size: var(--tsa-text-base);
+	line-height: var(--tsa-leading-relaxed);
+	margin-top: var(--tsa-space-6);
+}
+
+.tsa-enquiry-success.is-visible,
+.tsa-enquiry-error-summary.is-visible {
+	display: block;
+}
+
+/* Success region */
+.tsa-enquiry-success {
+	background-color: var(--tsa-color-aqua);
+	color: var(--tsa-color-teal-ink);
+	border: 1px solid var(--tsa-color-teal-ink);
+}
+
+/* Summary error region */
+.tsa-enquiry-error-summary {
+	background-color: var(--tsa-color-cream);
+	color: var(--tsa-color-gray-800);
+	border-left: 4px solid var(--tsa-color-error);
+}
+
+/* =============================================================================
+   Section 9 — Honeypot off-screen container
+   Positioned off-screen (not display:none) so unsophisticated bots that
+   skip hidden elements still see and potentially fill it. The aria-hidden
+   attribute on the wrapper prevents assistive technology from announcing it.
+   ============================================================================= */
+
+.tsa-honeypot-container {
+	position: absolute;
+	left: -9999px;
+	top: auto;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	opacity: 0;
+	pointer-events: none;
+}
+
+/* =============================================================================
+   Section 10 — Privacy notice paragraph
+   Small text beneath the form fields; link inherits global teal link style.
+   ============================================================================= */
+
+.tsa-enquiry-privacy {
+	font-size: var(--tsa-text-sm);
+	color: var(--tsa-color-gray-600);
+	line-height: var(--tsa-leading-relaxed);
+	margin-bottom: var(--tsa-space-4);
+}
+
+.tsa-enquiry-privacy a {
+	color: var(--tsa-color-teal-ink);
+	text-decoration: underline;
+}
+
+.tsa-enquiry-privacy a:hover {
+	color: var(--tsa-color-teal-ink);
+}
+
+.tsa-enquiry-privacy a:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 2px;
+	border-radius: var(--tsa-radius-sm);
+}
+
+/* =============================================================================
+   Reduced-motion overrides
+   When prefers-reduced-motion: reduce is active:
+   - The spinner rotation animation is replaced with an opacity pulse so
+     motion-sensitive users still receive a clear loading indication without
+     vestibular-triggering rotation.
+   - Transitions and hover transforms are disabled globally by style.css
+     (the existing * rule), but the animation override here is explicit.
+   ============================================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+	.tsa-btn-spinner {
+		animation: tsa-spin-pulse 1.2s ease-in-out infinite;
+		border-top-color: var(--tsa-color-teal);
+		transform: none;
+	}
+
+	@keyframes tsa-spin-pulse {
+
+		0%,
+		100% {
+			opacity: 1;
+		}
+
+		50% {
+			opacity: 0.3;
+		}
+	}
+}

@@ -33,7 +33,10 @@ function tsa_core_load() {
 	require_once TSA_CORE_DIR . 'includes/post-types/class-tsa-post-types.php';
 	require_once TSA_CORE_DIR . 'includes/taxonomies/class-tsa-taxonomies.php';
 	require_once TSA_CORE_DIR . 'includes/meta/class-tsa-meta.php';
+	require_once TSA_CORE_DIR . 'includes/seo/class-tsa-seo.php';
 	require_once TSA_CORE_DIR . 'includes/enquiry/class-tsa-enquiry.php';
+
+	TSA_SEO::register();
 
 	// Load admin classes.
 	if ( is_admin() ) {

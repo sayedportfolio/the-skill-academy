@@ -1,0 +1,80 @@
+/**
+ * TSA Theme — Accessibility utilities.
+ *
+ * @package TSA_Theme
+ */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+	outline: 2px solid var(--tsa-color-teal-ink);
+	outline-offset: 3px;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible),
+input:focus:not(:focus-visible),
+select:focus:not(:focus-visible),
+textarea:focus:not(:focus-visible),
+[tabindex]:focus:not(:focus-visible) {
+	outline: none;
+}
+
+.screen-reader-text:focus {
+	position: fixed !important;
+	top: var(--tsa-space-4);
+	left: var(--tsa-space-4);
+	z-index: var(--tsa-z-modal);
+	width: auto;
+	height: auto;
+	margin: 0;
+	padding: var(--tsa-space-3) var(--tsa-space-5);
+	overflow: visible;
+	clip: auto;
+	border-radius: var(--tsa-radius-sm);
+	background: var(--tsa-color-teal);
+	color: var(--tsa-color-black);
+	font-weight: var(--tsa-font-weight-bold);
+	text-decoration: underline;
+	transform: translateX(0);
+}
+
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+html {
+	scroll-padding-top: 6rem;
+}
+
+main[id="main-content"],
+[id="main-content"] {
+	scroll-margin-top: 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		transition-delay: 0ms !important;
+		scroll-behavior: auto !important;
+	}
+
+	.screen-reader-text:focus {
+		transition: none;
+	}
+}

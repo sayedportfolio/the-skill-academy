@@ -156,12 +156,17 @@ class TSA_Job_Meta_Box extends TSA_Meta_Box_Base {
 	/**
 	 * Render the Source & Verification meta box.
 	 *
+	 * Note: the nonce field is emitted in render_job_details_box(); it must
+	 * not be repeated here (one nonce per post-save cycle is sufficient and
+	 * duplicate hidden fields would add unnecessary page weight).
+	 *
 	 * @since 1.0.0
 	 *
 	 * @param \WP_Post $post The current post object.
 	 */
 	public function render_job_source_box( \WP_Post $post ): void {
 		$post_id = $post->ID;
+
 		// Source Name.
 		$source_name = $this->get_field_value( $post_id, '_tsa_job_source_name' );
 

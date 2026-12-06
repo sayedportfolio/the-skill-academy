@@ -77,8 +77,7 @@ get_header(); ?>
 				</div>
 			</section>
 
-			<!-- Enquiry Form -->
-			<?php if ( get_theme_mod( 'tsa_contact_form_content' ) || get_theme_mod( 'tsa_contact_form_shortcode' ) ) : ?>
+				<!-- Enquiry Form -->
 				<section class="tsa-contact-form-section" aria-labelledby="tsa-contact-form-title">
 					<h2 id="tsa-contact-form-title" class="tsa-section-title"><?php esc_html_e( 'Send Us a Message', 'tsa-theme' ); ?></h2>
 					<div class="tsa-contact-form">
@@ -87,12 +86,11 @@ get_header(); ?>
 						if ( $form_shortcode ) :
 							echo do_shortcode( $form_shortcode );
 						else :
-							echo wp_kses_post( get_theme_mod( 'tsa_contact_form_content' ) );
+							get_template_part( 'template-parts/forms/enquiry-form', null, array( 'form_type' => 'general' ) );
 						endif;
 						?>
 					</div>
 				</section>
-			<?php endif; ?>
 
 			<!-- Map -->
 			<?php if ( get_theme_mod( 'tsa_contact_map_embed' ) ) : ?>
